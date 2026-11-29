@@ -1,0 +1,624 @@
+{
+  "date": "2026-11-29",
+  "weekday": "星期日",
+  "displayDate": "2026年11月29日 星期日",
+  "issueLabel": "最新一期",
+  "summary": "10 首核验短摘录 · 16 条金句 · 1 篇内功",
+  "neigong": {
+    "date": "2026-11-29",
+    "title": "反客为主与物象潜行：用幽灵视角撕裂抒情假面",
+    "coreTechnique": "空间反客为主与隐秘物象侵入",
+    "secondaryTechniques": [
+      "物态化寄生",
+      "自毁式留白"
+    ],
+    "linkedSongIds": [
+      "2026-11-29-01",
+      "2026-11-29-05"
+    ],
+    "excerpt": "常规的情感写作往往落入‘第一人称向对方倾诉’的窠臼，而最高明的词作常将叙述者转化为无声的潜行者——借由物品的搬移与空间痕迹的置换，反客为主地完成了对关系的终极审判。",
+    "sections": [
+      {
+        "heading": "从‘旁白抒情’到‘幽灵侵入’",
+        "paragraphs": [
+          "许多词作者在处理单恋、疏离或幻灭时，习惯堆砌‘我很想你’‘独自流泪’之类的直接口白。然而，将观察点抽离至半空、甚至将自己物化为寄宿在对方生活中的幽灵，往往具备数倍的刺痛感。",
+          "当词人放弃直接对质，转而描绘‘喝过的咖啡杯失踪’‘被单被无声抽走’，这种行为本身就是一种极度克制却又近乎偏执的情感潜行。听众不是在听一段控诉，而是在目睹一场无声的空间占领与自我放逐。"
+        ]
+      },
+      {
+        "heading": "物品置换的心理战术与时间封存",
+        "paragraphs": [
+          "在具象化写作中，物品不仅是道具，更是情绪的物理证据。替换唱片、留下戒指、带走废纸，每一个动作都在重构对方的生活轨迹，但叙述者却在最后给出一记绝望的冷眼——‘你就算知，也不会想是我’。",
+          "同样的技法在外语民谣中表现为将身体与隐秘渴望塞入‘吧台铁栅之间’。通过物理阻隔与空间挤压，词作者把无法宣之于口的软弱与占有欲凝固成永恒的切片，让抒情不再流于表面，而是深陷于生活纹理中撕扯。"
+        ]
+      }
+    ]
+  },
+  "songs": [
+    {
+      "id": "2026-11-29-01",
+      "index": "01",
+      "title": "防不胜防",
+      "artist": "陈奕迅",
+      "lyricist": "黄伟文",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "清醒刺痛",
+      "technique": "反客为主与物态化侵入",
+      "lines": [
+        "为何喝过那咖啡杯无故失踪了",
+        "家里却仿佛增添了数本新书",
+        "为何你那床头玩具熊再找不到",
+        "花樽的花偏偏天天转色",
+        "也许这刻你仍然尚未发觉",
+        "家中有这一个访客",
+        "在你的唱机放低唱片是我",
+        "算是暗中一起分享过首歌",
+        "从你的套房带走被单是我",
+        "你睡过的至少我都睡过",
+        "从你工作间带走废纸是我",
+        "照着你的笔迹写封信给我"
+      ],
+      "translations": [],
+      "reason": "黄伟文将暗恋写成了悬疑窥伺的幽灵叙事，借物品的搬移与置换，把极度卑微转化为令人生畏的情感寄生。",
+      "neigongMatch": {
+        "note": "幽灵视角的极致范本，通过盗换物品建构扭曲的亲密关系，与内功主旨高度共鸣。",
+        "highlightLines": [
+          "在你的唱机放低唱片是我",
+          "从你的套房带走被单是我"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/31/c7/27/31c72721-4a4f-5039-e002-476b7a8467d5/mzaf_11033619282100486569.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%98%B2%E4%B8%8D%E5%8B%9D%E9%98%B2/542611601?i=542611733&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 83%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.joox.com"
+      }
+    },
+    {
+      "id": "2026-11-29-02",
+      "index": "02",
+      "title": "给自己的情书",
+      "artist": "王菲",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "静谧通透",
+      "technique": "反向自省与物态化比喻",
+      "lines": [
+        "请不要灰心你也会有人妒忌",
+        "你仰望到太高贬低的只有自己",
+        "别荡失太早旅游有太多胜地",
+        "你记住你发肤会与你庆祝钻禧",
+        "写这高贵情书",
+        "用自言自语作我的天书",
+        "自己都不爱怎么相爱",
+        "怎么可给爱人好处",
+        "这千斤重情书",
+        "在夜阑尽处如门前大树",
+        "没有他倚靠",
+        "归家也不必撇雨"
+      ],
+      "translations": [],
+      "reason": "林夕借佛学与自愈哲思，将情书转化为支撑自我的物理屏障，用清醒反诘击碎讨好型人格的迷思。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/58/ee/dc/58eedc45-3a73-0756-7af8-8b933df2b3bb/mzaf_5876111475162061153.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E7%B5%A6%E8%87%AA%E5%B7%B1%E7%9A%84%E6%83%85%E6%9B%B8-%E7%AC%91%E5%BF%98%E6%9B%B8-%E5%BB%A3%E6%9D%B1%E7%89%88/966489223?i=966489239&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com"
+      }
+    },
+    {
+      "id": "2026-11-29-03",
+      "index": "03",
+      "title": "火车驶向云外，梦安魂于九霄",
+      "artist": "刺猬",
+      "lyricist": "赵子健",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "独立摇滚",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与幻灭宿命反差",
+      "lines": [
+        "我那些残梦灵异九霄",
+        "徒忙漫奋斗满目沧愁",
+        "在滑翔之后完美坠落",
+        "在四维宇宙眩目遨游",
+        "我那些烂曲流窜九州",
+        "云游魂飞奏音愤符吼",
+        "黑色的不是夜晚是漫长的孤单",
+        "看脚下一片黑暗望头顶星光璀璨",
+        "叹世万物皆可盼唯真爱最短暂",
+        "一代人终将老去但总有人正年轻"
+      ],
+      "translations": [],
+      "reason": "赵子健用粗粝的朋克诗意记录了当代青年的幻灭与不甘，在满目疮痍的生活重压下迸发出震颤人心的力量。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/1f/91/18/1f91186d-6173-b7e4-5109-a4148ac7e5a7/mzaf_6093643597669081392.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E7%81%AB%E8%BB%8A%E9%A7%9B%E5%90%91%E9%9B%B2%E5%A4%96-%E5%A4%A2%E5%AE%89%E9%AD%82%E6%96%BC%E4%B9%9D%E9%9C%84/1332948713?i=1332948714&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com"
+      }
+    },
+    {
+      "id": "2026-11-29-04",
+      "index": "04",
+      "title": "城市",
+      "artist": "张悬",
+      "lyricist": "焦安溥",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣摇滚",
+      "emotion": "疲惫疏离",
+      "technique": "客观时间锚定与众生白描",
+      "lines": [
+        "夜里回忆是白天川流来往此刻偶经的车",
+        "活着时光如水经过你捧常想起渴有多渴",
+        "喜悦与伤痛是命运于社交中当时多嘴的舌",
+        "聊遍了所有万千的脸色还是在等一瞬间的心动",
+        "人们火热宗教理想娱乐",
+        "而我爱你你可能记得",
+        "我们相濡以沫长大后看晚餐时的TV show",
+        "人与蝉蝉与狗狗与深夜冲撞高处街灯的蛾",
+        "所有浮生里万千的脸孔让我因为你们隆重",
+        "而我爱你但不因你而什么"
+      ],
+      "translations": [],
+      "reason": "焦安溥以冷静宏观的现代主义视角穿透城市喧嚣，将都市人的群体饥渴与个体的隐秘孤独熔铸于一炉。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/57/6e/17/576e17a3-eec9-bf9e-d302-491458648af9/mzaf_12091115966271627789.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E5%9F%8E%E5%B8%82/317557859?i=317557867&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com"
+      }
+    },
+    {
+      "id": "2026-11-29-05",
+      "index": "05",
+      "title": "Between the Bars",
+      "artist": "Elliott Smith",
+      "lyricist": "Elliott Smith",
+      "language": "外文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "低保真民谣",
+      "emotion": "清醒刺痛",
+      "technique": "物态化寄生与双关诱惑",
+      "lines": [
+        "Drink up baby, stay up all night",
+        "With the things you could do",
+        "You won't but you might",
+        "The potential you'll be, that you'll never see",
+        "The promises you'll only make",
+        "Drink up with me now and forget all about",
+        "The pressure of days, do what I say",
+        "And I'll make you okay and drive them away",
+        "The images stuck in your head",
+        "People you've been before that you",
+        "Don't want around anymore",
+        "I'll kiss you again, between the bars"
+      ],
+      "translations": [
+        "喝干这杯吧宝贝，整夜别睡",
+        "想想你本可以做到的那些事",
+        "你不会去做，但你或许可以",
+        "那些你本可达到的潜能，你却永远见不到",
+        "那些你只会许下却无法兑现的诺言",
+        "现在陪我一醉方休，把一切抛诸脑后",
+        "日常岁月的窒息压力，听我的话就好",
+        "我会让你安然无恙，把它们彻底赶跑",
+        "那些卡在你脑海里挥之不去的阴影",
+        "那些你曾变成、如今不愿再面对的旧模样",
+        "那些推搡纠缠、绝不顺从你意愿的执念",
+        "我会在这铁栅与酒肆之间，再次亲吻你"
+      ],
+      "reason": "以酒精/药物的拟人化视角低语，温柔包裹着深刻的自我毁灭倾向，语调耳语般轻柔，字句却如手术刀般凌厉。",
+      "neigongMatch": {
+        "note": "词人将成瘾物人格化为救赎者，在吧台狭缝的空间隐喻中完成精神吞噬，与反客为主的物化技巧互为表里。",
+        "highlightLines": [
+          "The potential you'll be, that you'll never see",
+          "I'll kiss you again, between the bars"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/56/a7/df/56a7df52-3fb4-1c49-11e7-72438cb07330/mzaf_11460446142122429949.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/between-the-bars/313302066?i=313302072&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com"
+      }
+    },
+    {
+      "id": "2026-11-29-06",
+      "index": "06",
+      "title": "First Love / Late Spring",
+      "artist": "Mitski",
+      "lyricist": "Mitski",
+      "language": "外文",
+      "category": "近五年新人新作",
+      "genreVertical": "独立摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "惊恐心理倒错与痛觉预演",
+      "lines": [
+        "The black hole of the window where you sleep",
+        "The night breeze carries something sweet, a peach tree",
+        "Wild women don't get the blues",
+        "But I find that lately I've been crying like a tall child",
+        "So please hurry leave me, I can't breathe",
+        "Please don't say you love me",
+        "Mune ga hachikire-sōde",
+        "One word from you and I would jump off of this ledge I'm on, baby",
+        "Tell me 'don't,' so I can crawl back in",
+        "And I was so young when I behaved twenty five"
+      ],
+      "translations": [
+        "你沉睡时那扇窗宛如黑洞",
+        "晚风送来一丝甘甜，是桃树的气息",
+        "狂野肆意的女人从不会忧郁心碎",
+        "可我发现最近自己像个长得过高的孩子般哭泣",
+        "所以请快点离开我，我快要无法呼吸",
+        "求你千万别说你爱我",
+        "胸口几乎要炸裂开来",
+        "宝贝，只要你说一个字，我就会从当下的悬崖边缘一跃而下",
+        "快对我说‘不要跳’，好让我能退缩着爬回安全的地带",
+        "当我表现得像二十五岁那般成熟时，我还太年轻"
+      ],
+      "reason": "Mitski 展现了对亲密关系的极端恐惧：爱意不是安慰，而是将人推向悬崖的致命重负，字里行间充斥着神经质的自我撕扯。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/fd/44/38/fd4438dc-a1ef-6942-346f-db68e8511fca/mzaf_10414107169942300844.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/first-love-late-spring/1070245429?i=1070245510&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com"
+      }
+    },
+    {
+      "id": "2026-11-29-07",
+      "index": "07",
+      "title": "新写的旧歌",
+      "artist": "李宗盛",
+      "lyricist": "李宗盛",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "叙事民谣",
+      "emotion": "清醒刺痛",
+      "technique": "口语反转",
+      "lines": [
+        "比起母亲的总是忧心忡忡",
+        "是啊 他更像是个若无其事的旁观者",
+        "刻意拘谨的旁观者",
+        "遗憾 我从未将他写进我的歌",
+        "两个男人",
+        "极有可能终其一生只是长得像而已",
+        "有幸运的 成为知己",
+        "有不幸的 只能是甲乙",
+        "他等过你已来不及",
+        "一首新写的旧歌 它早该写了"
+      ],
+      "translations": [],
+      "reason": "李宗盛用近乎白描的手法审视东亚父子关系的疏离与沉默，以「只是长得像而已」的锋利断语撕碎温情幻象，达成迟暮之年的残酷和解。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/6d/8f/94/6d8f948e-b9a0-82d5-6f86-cad709f77515/mzaf_3642632247530593937.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%96%B0%E5%AF%AB%E7%9A%84%E8%88%8A%E6%AD%8C/1382174109?i=1382174172&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/x4300S8yK75_H6g7_H6g70XL-index.html"
+      }
+    },
+    {
+      "id": "2026-11-29-08",
+      "index": "08",
+      "title": "氧气",
+      "artist": "范晓萱",
+      "lyricist": "许常德",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "暗黑抒情",
+      "emotion": "绝望挽留",
+      "technique": "物态化比喻",
+      "lines": [
+        "沉入越来越深的海底",
+        "我开始想念你 我好孤寂",
+        "跌进越来越冷的爱里",
+        "我快不能呼吸 我想要你",
+        "人活着赖着一口氧气 氧气是你",
+        "如果你爱我 你会来找我",
+        "你会知道我 快不能活",
+        "如果你爱我 你会来救我",
+        "空气很稀薄 因为寂寞"
+      ],
+      "translations": [],
+      "reason": "许常德把不可或缺的情感依恋物态化为赖以生存的氧气，在深海下沉与空气稀薄的生理窒息感中，将绝望挽留推至极致。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bc/76/ba/bc76ba77-e183-07b1-e889-b97c1194f75a/mzaf_10224982075658825122.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%B0%A7%E6%B0%A3-%E7%BC%BA%E6%B0%A7%E7%89%88/538302306?i=538302473&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 89%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/O7N00H51D7-D95tLD95tL0XL-index.html"
+      }
+    },
+    {
+      "id": "2026-11-29-09",
+      "index": "09",
+      "title": "安九",
+      "artist": "老王乐队",
+      "lyricist": "张立长",
+      "language": "中文",
+      "category": "近五年新人新作",
+      "genreVertical": "民谣摇滚",
+      "emotion": "荒诞自嘲",
+      "technique": "口语反转",
+      "lines": [
+        "快把我的悲伤都带走",
+        "不要让我拥有得太多",
+        "知足常乐的那些年头",
+        "拥有无限的自由",
+        "你看着我的脸蛋放空",
+        "以为我已经拥有得足够",
+        "知足常乐的那些年头",
+        "有你和我",
+        "在快乐与悲伤都写在我们的脸上的那些时代里",
+        "我们不需要去隐藏我们的情绪"
+      ],
+      "translations": [],
+      "reason": "张立长以大学食堂“安九”为青春的精神原点，在重复而荒诞的诉求中，反讽成长对情绪表达的层层规训与剥夺。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/1e/78/29/1e78299f-6be1-f819-a03d-b5b8cb621ca8/mzaf_3647659525507946466.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/enjoy/1477008209?i=1477008210&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://streetvoice.com/wearewang/songs/590390/"
+      }
+    },
+    {
+      "id": "2026-11-29-10",
+      "index": "10",
+      "title": "Blackstar",
+      "artist": "David Bowie",
+      "lyricist": "David Bowie",
+      "language": "外文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "实验摇滚 / 艺术摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "物态化比喻",
+      "lines": [
+        "In the villa of Ormen, in the villa of Ormen",
+        "Stands a solitary candle",
+        "At the centre of it all, at the centre of it all",
+        "Your eyes",
+        "On the day of execution, on the day of execution",
+        "Only women kneel and smile",
+        "Something happened on the day he died",
+        "Spirit rose a metre and stepped aside",
+        "Somebody else took his place, and bravely cried",
+        "I'm a blackstar, I'm a blackstar"
+      ],
+      "translations": [
+        "在奥尔蒙的庄园里，在奥尔蒙的庄园里",
+        "立着一根孤绝的蜡烛",
+        "在万物的核心中央，在万物的核心中央",
+        "是你的眼睛",
+        "在行刑的那一日，在行刑的那一日",
+        "唯有女人们跪下并微笑",
+        "在他死去的那天发生了一些异事",
+        "灵魂升起了一米，然后退到一旁",
+        "另一个人取代了他的位置，勇敢地高喊",
+        "我是一颗黑星，我是一颗黑星"
+      ],
+      "reason": "鲍伊在生命终章将死亡排演为庄严的异教仪式，灵魂升起退居一旁的冷峻凝视，完成了向艺术殉道的最后神谕。",
+      "audio": {
+        "youtubeId": "kszLwBaC4Sw",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "0Fao855T3klV3REFRFHRF3"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/05/f8/61/05f8619c-e981-c08c-f6f3-24769af03b6d/mzaf_17880425683250301317.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/1676286487?i=1676286495&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/davidbowie/blackstar.html"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2026-11-29-q01",
+      "index": "01",
+      "category": "外国文学",
+      "emotion": "疲惫疏离",
+      "technique": "物态化比喻",
+      "text": "在这个世界上，我总觉得自己像一个多余的行李。",
+      "source": "太宰治 · 《人间失格》"
+    },
+    {
+      "id": "2026-11-29-q02",
+      "index": "02",
+      "category": "散文随笔",
+      "emotion": "清醒刺痛",
+      "technique": "锋利自嘲",
+      "text": "我常觉得我是一只死在自己网里的蜘蛛。",
+      "source": "鲁迅 · 《野草》"
+    },
+    {
+      "id": "2026-11-29-q03",
+      "index": "03",
+      "category": "外国文学",
+      "emotion": "幻灭疏离",
+      "technique": "递进设问与心理刺探",
+      "text": "你以为你逃脱了，其实你不过是从一个牢笼跳进了另一个。",
+      "source": "米兰·昆德拉 · 《不能承受的生命之轻》"
+    },
+    {
+      "id": "2026-11-29-q04",
+      "index": "04",
+      "category": "影视台词",
+      "emotion": "客观时间锚定",
+      "technique": "口语反转",
+      "text": "不知道从什么时候开始，在什么东西上面都有个日期。",
+      "source": "王家卫 · 《重庆森林》"
+    },
+    {
+      "id": "2026-11-29-q05",
+      "index": "05",
+      "category": "外国文学",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "贫穷不是缺乏美德，而是缺乏金钱。",
+      "source": "乔治·奥威尔 · 《巴黎伦敦落魄记》"
+    },
+    {
+      "id": "2026-11-29-q06",
+      "index": "06",
+      "category": "中文小说",
+      "emotion": "疲惫疏离",
+      "technique": "留白张力",
+      "text": "雨声潺潺，像住在溪边，宁愿天天下雨，以为你是因为下雨不来。",
+      "source": "张爱玲 · 《小团圆》"
+    },
+    {
+      "id": "2026-11-29-q07",
+      "index": "07",
+      "category": "纪实访谈",
+      "emotion": "清醒刺痛",
+      "technique": "温柔反讽",
+      "text": "痛苦是不能被比较的，每一个人的痛苦对他自己来说都是百分之百。",
+      "source": "杨本芬 · 《秋园》"
+    },
+    {
+      "id": "2026-11-29-q08",
+      "index": "08",
+      "category": "外国文学",
+      "emotion": "静谧通透",
+      "technique": "哲思断言",
+      "text": "一个人知道自己为什么而活，就可以忍受任何一种生活。",
+      "source": "弗里德里希·尼采 · 《偶像的黄昏》"
+    },
+    {
+      "id": "2026-11-29-q09",
+      "index": "09",
+      "category": "外国文学",
+      "emotion": "绝望挽留",
+      "technique": "留白张力",
+      "text": "Stay with me, even as a ghost.",
+      "source": "Emily Brontë · 《Wuthering Heights》"
+    },
+    {
+      "id": "2026-11-29-q10",
+      "index": "10",
+      "category": "散文随笔",
+      "emotion": "静谧通透",
+      "technique": "物态化比喻",
+      "text": "心之所向，素履以往，生如逆旅，一苇以航。",
+      "source": "木心 · 《哥伦比亚的倒影》"
+    },
+    {
+      "id": "2026-11-29-q11",
+      "index": "11",
+      "category": "影视台词",
+      "emotion": "清醒刺痛",
+      "technique": "温柔反讽",
+      "text": "有些鸟儿是关不住的，它们的羽毛太鲜亮了。",
+      "source": "弗兰克·德拉邦特 · 《肖申克的救赎》"
+    },
+    {
+      "id": "2026-11-29-q12",
+      "index": "12",
+      "category": "外国文学",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "把所有的钱都换成面包，胃里依然感到寒冷。",
+      "source": "陀思妥耶夫斯基 · 《穷人》"
+    },
+    {
+      "id": "2026-11-29-q13",
+      "index": "13",
+      "category": "外国文学",
+      "emotion": "疲惫疏离",
+      "technique": "递进设问与心理刺探",
+      "text": "Where do you go when you go quiet?",
+      "source": "Virginia Woolf · 《The Waves》"
+    },
+    {
+      "id": "2026-11-29-q14",
+      "index": "14",
+      "category": "纪实访谈",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "text": "我不过是把骨头里的酸痛，一笔笔抄在纸上。",
+      "source": "陈年喜 · 《炸裂志》"
+    },
+    {
+      "id": "2026-11-29-q15",
+      "index": "15",
+      "category": "优质网文",
+      "emotion": "绝望挽留",
+      "technique": "逻辑倒错",
+      "text": "如果回头看不见岸，那就溺死在风浪里吧。",
+      "source": "烽火戏诸侯 · 《雪中悍刀行》"
+    },
+    {
+      "id": "2026-11-29-q16",
+      "index": "16",
+      "category": "中文小说",
+      "emotion": "荒诞自嘲",
+      "technique": "口语反转",
+      "text": "人的一切痛苦，本质上都是对自己无能的愤怒。",
+      "source": "王小波 · 《黄金时代》"
+    }
+  ]
+}
