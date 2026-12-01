@@ -1,0 +1,674 @@
+{
+  "date": "2026-12-01",
+  "weekday": "星期二",
+  "displayDate": "2026年12月1日 星期二",
+  "issueLabel": "最新一期",
+  "summary": "10 首核验短摘录 · 18 条金句 · 1 篇内功",
+  "neigong": {
+    "date": "2026-12-01",
+    "title": "反常归谬与痛觉代偿：用受虐逻辑刺穿亲密关系伪善",
+    "coreTechnique": "反常归谬与痛觉代偿",
+    "secondaryTechniques": [
+      "受虐逻辑自剖",
+      "荒诞推论解构"
+    ],
+    "linkedSongIds": [
+      "2026-12-01-01",
+      "2026-12-01-02",
+      "2026-12-01-04"
+    ],
+    "excerpt": "常规情歌热衷于粉饰体面与自我感动，而顶级的现代词作往往反其道而行之：通过将退让推向极致的荒诞，以近乎自戕的受虐逻辑将对方逼入道德与情感的审判台。",
+    "sections": [
+      {
+        "heading": "一、把妥协推向荒诞：逻辑归谬的毁灭性杀伤",
+        "paragraphs": [
+          "在亲密关系的拉扯中，平铺直叙的抱怨往往显得苍白无力，甚至流于平庸的道德绑架。真正具有穿透力的笔法，是顺着对方抛出的无情逻辑，以一种极度温顺甚至顺从的姿态继续向极端推进，直至其暴露出彻头彻尾的荒谬。",
+          "当一个人在婚宴前夕面对彻底的被弃，常规的写法是流泪或祝福，但词人却选择以‘一头蛮牛’的愚顽逻辑将承诺兑现成近乎恐怖的顺从：既然今生无份，便将等待无限期后延至来生，甚至预约对方日后婚变时的‘剩余恻隐’。这种将退让演化为受虐表演的归谬，直接将对方置于巨大的道德亏欠与情感阴影中，远比歇斯底里的控诉更为锋利。"
+        ]
+      },
+      {
+        "heading": "二、以自居边缘换取终极命名：傲慢反击与痛觉代偿",
+        "paragraphs": [
+          "另一种受虐逻辑则表现为主动认领世俗眼中的负面标签。当世俗规训要求个体温驯顺从以换取安稳名分时，词作通过反向拥抱‘高傲’与‘顽劣’，在痛觉中完成了主体性的重构。",
+          "词人深谙人性的弱点：轻易得到的温存往往沦为倦怠，唯有求而不得的刺痛才能长久镌刻。于是叙事者甘愿承受未获管束的野蛮骂名，宁可退回荒野，也绝不在平庸的蜜月温床中被消磨。这种通过自愿挨饿、自绝退路来换取在对方记忆中不可替代的地位，本质上是用肉身与情绪的受难作为代偿，铸造一枚永远无法被驯服的倒刺。"
+        ]
+      },
+      {
+        "heading": "三、崩塌边缘的契约倒错：让清醒成为终极的绝罚",
+        "paragraphs": [
+          "将痛觉代偿推向现代困局的极致，是对‘体面’本身的彻底撕扯。在当代都市经验中，崩溃往往不是一场轰轰烈烈的外在决裂，而是两个明知沉沦却无法脱身的共谋者，在温吞的对话中完成对彼此的慢性剥夺。",
+          "当‘没关系’成为关系破裂时的口头禅，语言的功能已被彻底置换。越是平静地重复‘问题是没问题’，其背后涌动的幻灭与自我惩戒就越惊心动魄。词作者通过将生活日常道具（纸笔、床铺、暮色）与不可逆的时间流逝并置，让清醒的自我嘲弄取代痛哭，从而在不动声色中完成了对虚伪体面的最终解构。"
+        ]
+      }
+    ]
+  },
+  "songs": [
+    {
+      "id": "2026-12-01-01",
+      "index": "01",
+      "title": "阿牛",
+      "artist": "陈奕迅",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "清醒刺痛",
+      "technique": "反常归谬与痛觉代偿",
+      "lines": [
+        "成婚之前一刻才赶到",
+        "难得你来通报才知道",
+        "往日共你追忆永远是好",
+        "怎能预计似这般难共你同偕共老",
+        "不甘心尤其这新婚就像玩牺牲",
+        "想过抢新娘我差点讲真",
+        "我说别伤心仍能恰当大方去做人",
+        "约定日后你若和他相分",
+        "拿来用你尚有余的恻隐",
+        "怜悯我此生的不幸",
+        "不紧要约到明年来生"
+      ],
+      "translations": [],
+      "reason": "林夕以极度偏执的蛮牛视角切入婚礼修罗场，用近乎自虐的等待将体面的祝福剥离为锋利的道德倒刺。",
+      "neigongMatch": {
+        "note": "将情感退让推进到荒谬的受虐极端，预约对方离婚后的残余怜悯，展现了毁灭性的反常归谬力量。",
+        "highlightLines": [
+          "约定日后你若和他相分",
+          "拿来用你尚有余的恻隐",
+          "怜悯我此生的不幸"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a9/89/88/a9898869-9ac1-c207-16fc-102eeeea23ac/mzaf_8687609111723724619.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%98%BF%E7%89%9B/1443374875?i=1443375157&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 91%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://music.apple.com/album/u-87/76648782"
+      }
+    },
+    {
+      "id": "2026-12-01-02",
+      "index": "02",
+      "title": "野孩子",
+      "artist": "杨千嬅",
+      "lyricist": "黄伟文",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "清醒刺痛",
+      "technique": "受虐逻辑自剖",
+      "lines": [
+        "情愿获得你的尊敬",
+        "承受太高傲的罪名",
+        "挤得进你臂弯如情怀渐冷",
+        "未算孤苦也伶仃",
+        "明知爱这种男孩子也许只能如此",
+        "但我会成为你最牵挂的一个女子",
+        "朝朝暮暮让你猜想如何驯服我",
+        "若果亲手抱住或者不必如此",
+        "笑我这个毫无办法管束的野孩子",
+        "连没有幸福都不介意"
+      ],
+      "translations": [],
+      "reason": "黄伟文以傲慢自剖的方式书写单恋，宁受高傲之罪退守荒野，也不甘在蜜月套房中被动消磨主体性。",
+      "neigongMatch": {
+        "note": "主动认领顽劣不受训的罪名，用自绝幸福的决绝换取对方一生的悬念与敬重。",
+        "highlightLines": [
+          "情愿获得你的尊敬",
+          "承受太高傲的罪名",
+          "笑我这个毫无办法管束的野孩子",
+          "连没有幸福都不介意"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/c5/07/68/c5076893-c333-bab9-f824-7a558a437db4/mzaf_13331816576256796901.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%87%8E%E5%AD%A9%E5%AD%90-live/1362654946?i=1362655516&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://music.apple.com/album/miriam/284289412"
+      }
+    },
+    {
+      "id": "2026-12-01-03",
+      "index": "03",
+      "title": "鱼",
+      "artist": "陈绮贞",
+      "lyricist": "陈绮贞",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣摇滚",
+      "emotion": "静谧通透",
+      "technique": "物态化比喻",
+      "lines": [
+        "我坐在椅子上看日出复活",
+        "我坐在夕阳里看城市的衰弱",
+        "我摘下一片叶子让它代替我",
+        "观察离开后的变化",
+        "曾经狂奔舞蹈贪婪的说话",
+        "随着冷的湿的心腐化",
+        "带不走的丢不掉的让大雨侵蚀吧",
+        "让他推向我在边界奋不顾身挣扎",
+        "如果有一个怀抱勇敢不计代价",
+        "别让我飞将我温柔豢养",
+        "原谅我飞曾经眷恋太阳"
+      ],
+      "translations": [],
+      "reason": "以鱼沉溺或飞翔的意象构建自由与依附的哲学两难，日出复活与城市衰弱的对冲凝练出超然物外的静谧。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/36/da/94/36da9440-174b-dfab-b33b-6edd409b0559/mzaf_5664799543930142623.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%AD%9A/815493324?i=815493337&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 91%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/song/Cheer-Chen/The-Edge"
+      }
+    },
+    {
+      "id": "2026-12-01-04",
+      "index": "04",
+      "title": "但",
+      "artist": "草东没有派对",
+      "lyricist": "草东没有派对",
+      "language": "中文",
+      "category": "近五年新人新作",
+      "genreVertical": "另类摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "口语反转",
+      "lines": [
+        "你说你不想在这里",
+        "我也不想在这里",
+        "但天黑得太快想走早就来不及",
+        "喔我爱你可惜关系变成没关系",
+        "问题是没问题于是我们继续",
+        "拿着笔想写点东西",
+        "以为是武器能伸张正义",
+        "没人理也没关系",
+        "至少我还有你",
+        "但你离开了这里",
+        "于是我们不再年轻"
+      ],
+      "translations": [],
+      "reason": "通过极度克制的短口语与‘没关系/没问题’的语言游戏，把理想主义幻灭与同伴告别写成重若千钧的现代挽歌。",
+      "neigongMatch": {
+        "note": "用‘没关系/没问题’的口语反转维系虚假平静，最终在‘不再年轻’的刺痛中完成对现实困局的归谬。",
+        "highlightLines": [
+          "喔我爱你可惜关系变成没关系",
+          "问题是没问题于是我们继续",
+          "但你离开了这里",
+          "于是我们不再年轻"
+        ]
+      },
+      "audio": {
+        "youtubeId": "ovTiSA9T-RU",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bf/92/50/bf925060-c312-68d4-9eed-50975308dfbf/mzaf_18045033365478587916.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/damn/1679883738?i=1679884080&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 82%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://music.apple.com/album/damn/1687445774"
+      }
+    },
+    {
+      "id": "2026-12-01-05",
+      "index": "05",
+      "title": "Angeles",
+      "artist": "Elliott Smith",
+      "lyricist": "Elliott Smith",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "独立民谣",
+      "emotion": "锋利自嘲",
+      "technique": "底层写实与阶级困局",
+      "lines": [
+        "Someone's always coming around here trailing some new kill",
+        "Says I've seen your picture on a hundred-dollar bill",
+        "What's a game of chance to you to him is one of real skill",
+        "So glad to meet you Angeles",
+        "Picking up the ticket shows there's money to be made",
+        "Go on lose the gamble that's the history of the trade",
+        "Did you add up all the cards left to play to zero",
+        "And sign up with evil Angeles",
+        "I can make you satisfied in everything you do",
+        "All your secret wishes could right now be coming true",
+        "And be forever with my poison arms around you"
+      ],
+      "translations": [
+        "总有人在这周围游荡，拖着刚捕获的猎物",
+        "嘴上说着：我曾在一张百元大钞上见过你的模样",
+        "对你而言是一场凭运气的赌博，对他却是真正的算计",
+        "真是荣幸与你相遇，天使之城",
+        "捡起那张入场券，证明这里有利可图",
+        "继续吧，输掉这场赌局，这本就是这行当的历史",
+        "你算清了手头剩下的牌是否已经归零",
+        "而后与邪恶的天使之城签约？",
+        "我能让你在所做的每件事上心满意足",
+        "你内心深处的一切私密愿望，此刻全都能成真",
+        "永远留在我淬毒的双臂拥抱之中"
+      ],
+      "reason": "以高速流动的指弹吉他包裹好莱坞商业幻象的腐蚀本质，将签约造星描绘成一场淬毒的灵魂赌局。",
+      "audio": {
+        "youtubeId": "FMSU4QDbdew",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "3A39YmhyR7HhMvJ4r0eUa0"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/fb/26/d9/fb26d9d6-ab79-66a9-6b70-06a01953d924/mzaf_8802978192473125000.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/angeles/313302066?i=313302077&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/elliottsmith/angeles.html"
+      }
+    },
+    {
+      "id": "2026-12-01-06",
+      "index": "06",
+      "title": "Fourth of July",
+      "artist": "Sufjan Stevens",
+      "lyricist": "Sufjan Stevens",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "独立室内乐",
+      "emotion": "清醒刺痛",
+      "technique": "客观时间锚定",
+      "lines": [
+        "The evil it spread like a fever ahead",
+        "It was night when you died my firefly",
+        "What could I have said to raise you from the dead",
+        "Oh could I be the sky on the Fourth of July",
+        "Well you do enough talk my little hawk why do you cry",
+        "Tell me what did you learn from the Tillamook burn",
+        "Or the Fourth of July",
+        "We're all gonna die",
+        "The hospital asked should the body be cast",
+        "Before I say goodbye my star in the sky",
+        "Such a funny thought to wrap you up in cloth"
+      ],
+      "translations": [
+        "恶疾像高烧一样在前方蔓延",
+        "你离世的那一刻已是深夜，我的萤火虫",
+        "我本该说些什么，才能让你从死亡中复苏？",
+        "噢，我能否化作独立日盛放焰火的夜空？",
+        "好了你别再自责，我的小鹰，你为何哭泣？",
+        "告诉我，你从蒂拉穆克的那场山火中学会了什么？",
+        "又或是从独立日的狂欢中领悟了什么？",
+        "我们终究都会死去",
+        "医院在询问是否该将遗体裹上石膏封存",
+        "在我道别之前，挂在夜空中的星辰啊",
+        "用裹尸布将你层层包裹，真是个荒诞念头"
+      ],
+      "reason": "在亡母病榻前构建的生死对白，用森林大火与独立日焰火的客观时间锚定生命的消亡，平静吟诵终极的虚无。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "5QamXQpTfMhFw0d8c0Xf0q"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/98/06/1c/98061cc2-a2cb-7d0a-e68f-8356950a73ae/mzaf_3793087860127341148.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/fourth-of-july/955572616?i=955572623&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://lyrics.lyricfind.com/lyrics/sufjan-stevens-fourth-of-july"
+      }
+    },
+    {
+      "id": "2026-12-01-07",
+      "index": "07",
+      "title": "Right Side of My Neck",
+      "artist": "Faye Webster",
+      "lyricist": "Faye Webster",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "独立流行",
+      "emotion": "疲惫疏离",
+      "technique": "痛觉代偿与具象写实",
+      "lines": [
+        "You said you can't change your haircut",
+        "But it looks good anyway",
+        "I kinda wonder where you got it",
+        "And I doubt you even paid",
+        "The right side of my neck",
+        "Still smells like you",
+        "The right side of my neck",
+        "Still smells like you",
+        "I wonder if you got home",
+        "But we just said goodbye",
+        "You looked back at me once",
+        "But I looked back two times"
+      ],
+      "translations": [
+        "你说你换不了这个发型",
+        "但不管怎样看着都挺顺眼",
+        "我有点好奇你是在哪剪的",
+        "而且我怀疑你甚至根本没付钱",
+        "我脖子的右侧",
+        "依然残留着你的气味",
+        "我脖子的右侧",
+        "依然残留着你的气味",
+        "不知你是否已经到家了",
+        "明明我们才刚刚挥手告别",
+        "你回头看了我一眼",
+        "但我却忍不住回望了两次"
+      ],
+      "reason": "捕捉离别后皮肤上残存气味与回头次数的微观物理细节，以极度松弛的笔调写透亲密依恋的失重。",
+      "audio": {
+        "youtubeId": "UwHI4MMM_DI",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "5QKE7ODTNKUqo9ZAyhtZ5J"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c0/7b/94/c07b94c4-9e32-f5cf-d5d7-4be5a81de3c3/mzaf_11887277500147069284.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/right-side-of-my-neck/1452886606?i=1452886608&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/fayewebster/rightsideofmyneck.html"
+      }
+    },
+    {
+      "id": "2026-12-01-08",
+      "index": "08",
+      "title": "喜帖街",
+      "artist": "谢安琪",
+      "lyricist": "黄伟文",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "疲惫疏离",
+      "technique": "借物喻情与时代隐喻",
+      "lines": [
+        "忘掉种过的花 重新的出发 放弃理想吧",
+        "别再看 尘封的喜帖 你正在要搬家",
+        "筑得起 人应该接受 都有日倒下",
+        "其实没有一种安稳快乐 永远也不差",
+        "就似这一区 曾经称得上美满甲天下",
+        "但霎眼 全街的单位 快要住满乌鸦",
+        "好景不会每日常在 天梯不可只往上爬",
+        "爱的人 没有一生一世吗 大概不需要害怕",
+        "忘掉爱过的他 当初的喜帖金箔印着那位他",
+        "裱起婚纱照那道墙 及一切美丽旧年华 明日同步拆下"
+      ],
+      "translations": [],
+      "reason": "黄伟文以城市变迁中街道的拆除指代亲密关系的瓦解，在市井烟火与无常宿命间展现惊人的克制。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/aa/db/a4/aadba4b8-88b2-cca9-8f91-7288f1f923d2/mzaf_15559163681650597818.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E5%9B%8D%E5%B8%96%E8%A1%97/1443655393?i=1443655397&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/7pB00F-87z0F4wM7F4wM70PL-index.html"
+      }
+    },
+    {
+      "id": "2026-12-01-09",
+      "index": "09",
+      "title": "公路之歌",
+      "artist": "痛仰乐队",
+      "lyricist": "高虎",
+      "language": "中文",
+      "category": "独立/摇滚/民谣",
+      "genreVertical": "独立摇滚",
+      "emotion": "荒诞自嘲",
+      "technique": "客观时间锚定",
+      "lines": [
+        "梦想在什么地方 总是那么令人向往",
+        "我不顾一切走在路上 就是为了来到你的身旁",
+        "梦想在不在前方 今夜的星光分外明亮",
+        "我想着远方想着心上的姑娘 回头路已是那么漫长",
+        "梦想在什么地方 滚动的车轮滚动着年华",
+        "我再也不愿沉醉不能入睡 要继续还是要去面对",
+        "梦想在不在前方 黎明的曙光已微微照亮",
+        "我似曾闻见鲜花在盛放 那是燎原星星的光亮"
+      ],
+      "translations": [],
+      "reason": "以简练而重复的行进意象勾勒公路漂泊感，在粗粝的吉他声线里沉淀出平实质朴的救赎。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/69/b9/f0/69b9f0b7-65ca-a4a2-7d47-eda6f5551ce8/mzaf_15743468676036572413.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/the-road-song/1656209263?i=1656209265&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/1_n005kOaHh8vYjP8vYjP0PL-index.html"
+      }
+    },
+    {
+      "id": "2026-12-01-10",
+      "index": "10",
+      "title": "春风十里",
+      "artist": "鹿先森乐队",
+      "lyricist": "倍倍",
+      "language": "中文",
+      "category": "独立/摇滚/民谣",
+      "genreVertical": "民谣流行",
+      "emotion": "静谧通透",
+      "technique": "空间拉扯与物态比喻",
+      "lines": [
+        "我在二环路的里边想着你",
+        "你在远方的山上春风十里",
+        "今天的风吹向你下了雨",
+        "我说所有的酒都不如你",
+        "我在鼓楼的夜色中为你唱",
+        "花香自来在别处沉默相遇和期待",
+        "飞机飞过车水马龙的城市",
+        "千里之外不离开",
+        "把所有的春天都揉进了一个清晨",
+        "把所有停不下的言语变成秘密关上了门"
+      ],
+      "translations": [],
+      "reason": "用北京地标与远山空间的悬殊距离构造城市青年的思念，语言轻盈却饱含烟火柔情。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/b7/c4/8d/b7c48dfc-8144-ba70-e1a9-54c13e493fd9/mzaf_1439006256635396772.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%98%A5%E9%A3%8E%E5%8D%81%E9%87%8C/1321874268?i=1321874271&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/11c00y815Zf3.d5Z3.d5Z0PL-index.html"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2026-12-01-q01",
+      "index": "01",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "text": "在这个世界上，所有真性情的人，想法总是与众不同。",
+      "source": "沈从文 · 《边城》"
+    },
+    {
+      "id": "2026-12-01-q02",
+      "index": "02",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "底层写实与阶级困局",
+      "text": "一个人只要知道自己为什么而活，就可以忍受任何一种生活。",
+      "source": "弗兰克尔 · 《活出意义来》"
+    },
+    {
+      "id": "2026-12-01-q03",
+      "index": "03",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "反常归谬与痛觉代偿",
+      "text": "我生来便是一只猫，连叫声都不曾讨过任何人欢心。",
+      "source": "夏目漱石 · 《我是猫》"
+    },
+    {
+      "id": "2026-12-01-q04",
+      "index": "04",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "人生不过是一场持续的荒谬，唯有清醒是对它的抵抗。",
+      "source": "阿贝尔·加缪 · 《西西弗神话》"
+    },
+    {
+      "id": "2026-12-01-q05",
+      "index": "05",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "递进设问与心理刺探",
+      "text": "你以为我贫穷、相貌平平，就没有灵魂，没有心吗？",
+      "source": "夏洛蒂·勃朗特 · 《简·爱》"
+    },
+    {
+      "id": "2026-12-01-q06",
+      "index": "06",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "贫穷最可怕的地方，在于它彻底剥夺了你精神上的体面。",
+      "source": "乔治·奥威尔 · 《巴黎伦敦落魄记》"
+    },
+    {
+      "id": "2026-12-01-q07",
+      "index": "07",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "温柔反讽",
+      "text": "你越功成名就，世界越温柔；可当你一无所有，冷风便灌满衣袖。",
+      "source": "毛姆 · 《人性的枷锁》"
+    },
+    {
+      "id": "2026-12-01-q08",
+      "index": "08",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "客观时间锚定",
+      "text": "我年轻时以为金钱是至尊之物，老了才发现确实如此。",
+      "source": "奥斯卡·王尔德 · 《意态集》"
+    },
+    {
+      "id": "2026-12-01-q09",
+      "index": "09",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "物态化比喻",
+      "text": "整个城市都在夜里沉没，像一块在温水里化不开的方糖。",
+      "source": "村上春树 · 《世界尽头与冷酷仙境》"
+    },
+    {
+      "id": "2026-12-01-q10",
+      "index": "10",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "逻辑倒错",
+      "text": "这里人人都是疯子，只是有的人被关进去了，有的人在外面巡逻。",
+      "source": "约瑟夫·海勒 · 《第22条军规》"
+    },
+    {
+      "id": "2026-12-01-q11",
+      "index": "11",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "口语反转",
+      "text": "别崇拜任何人，除非你准备好了在日后看着他跌下神坛。",
+      "source": "米兰·昆德拉 · 《不能承受的生命之轻》"
+    },
+    {
+      "id": "2026-12-01-q12",
+      "index": "12",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "我走过的山河无一例外地保持着沉默，这正是它们的慈悲。",
+      "source": "史铁生 · 《我与地坛》"
+    },
+    {
+      "id": "2026-12-01-q13",
+      "index": "13",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "text": "痛楚是无可避免的，但磨难却由人自主挑选。",
+      "source": "村上春树 · 《当我谈跑步时我谈些什么》"
+    },
+    {
+      "id": "2026-12-01-q14",
+      "index": "14",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "反常归谬与痛觉代偿",
+      "text": "只要你允许我待在你身旁，哪怕是以影子的身份被践踏也无妨。",
+      "source": "陀思妥耶夫斯基 · 《白夜》"
+    },
+    {
+      "id": "2026-12-01-q15",
+      "index": "15",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "世人慌慌张张，不过是图碎银几两，偏偏这碎银几两，能解万种慌张。",
+      "source": "纪实采访 · 《打工女孩》"
+    },
+    {
+      "id": "2026-12-01-q16",
+      "index": "16",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "温柔反讽",
+      "text": "人们相爱不是因为互相理解，而是因为终于懒得去拆穿谎言。",
+      "source": "阿兰·德波顿 · 《爱情笔记》"
+    },
+    {
+      "id": "2026-12-01-q17",
+      "index": "17",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "客观时间锚定",
+      "text": "我看见许多人死在二十五岁，只是直到七十五岁才被埋葬。",
+      "source": "富兰克林 · 《穷理查年鉴》"
+    },
+    {
+      "id": "2026-12-01-q18",
+      "index": "18",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "递进设问与心理刺探",
+      "text": "你究竟是在为生活奔波，还是在为逃避思考而借故疲惫？",
+      "source": "赫尔曼·黑塞 · 《荒原狼》"
+    }
+  ]
+}

@@ -1,7 +1,15 @@
 {
-  "latest": "2026-11-30",
-  "updatedAt": "2026-11-30T00:46:49.307Z",
+  "latest": "2026-12-01",
+  "updatedAt": "2026-12-01T01:09:58.362Z",
   "issues": [
+    {
+      "date": "2026-12-01",
+      "displayDate": "2026年12月1日 星期二",
+      "neigongTitle": "反常归谬与痛觉代偿：用受虐逻辑刺穿亲密关系伪善",
+      "coreTechnique": "反常归谬与痛觉代偿",
+      "songCount": 10,
+      "quoteCount": 18
+    },
     {
       "date": "2026-11-30",
       "displayDate": "2026年11月30日 星期一",
