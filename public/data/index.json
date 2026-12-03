@@ -1,7 +1,15 @@
 {
-  "latest": "2026-12-01",
-  "updatedAt": "2026-12-01T01:09:58.362Z",
+  "latest": "2026-12-03",
+  "updatedAt": "2026-12-03T01:55:56.931Z",
   "issues": [
+    {
+      "date": "2026-12-03",
+      "displayDate": "2026年12月3日 星期四",
+      "neigongTitle": "反常归谬与痛觉代偿：用受虐逻辑反向刺穿体面幻觉",
+      "coreTechnique": "反常归谬与痛觉代偿",
+      "songCount": 10,
+      "quoteCount": 20
+    },
     {
       "date": "2026-12-01",
       "displayDate": "2026年12月1日 星期二",
