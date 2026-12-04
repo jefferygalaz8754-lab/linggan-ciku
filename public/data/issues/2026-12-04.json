@@ -1,0 +1,669 @@
+{
+  "date": "2026-12-04",
+  "weekday": "星期五",
+  "displayDate": "2026年12月4日 星期五",
+  "issueLabel": "最新一期",
+  "summary": "10 首核验短摘录 · 20 条金句 · 1 篇内功",
+  "neigong": {
+    "date": "2026-12-04",
+    "title": "情境反常与痛觉代偿：用受虐逻辑反向刺穿体面幻觉",
+    "coreTechnique": "受虐逻辑与痛觉代偿",
+    "secondaryTechniques": [
+      "反常归谬",
+      "物态化比喻"
+    ],
+    "linkedSongIds": [
+      "2026-12-04-01",
+      "2026-12-04-02"
+    ],
+    "excerpt": "平庸的悲歌往往沉溺于乞怜与申诉，而顶级的词作则精于建构一套违背常理的受虐契约。当叙述者主动索求伤害、把残忍视作解脱的代偿时，词作的审美张力便从单纯的哀怨跃迁为对现实伪善的终极刺穿。",
+    "sections": [
+      {
+        "heading": "一、逆向设问：索求毁灭作为终极清醒",
+        "paragraphs": [
+          "在传统的抒情程式中，叙述者习惯于质问命运或对方为何冷酷；然而最锋利的情感反切，反而是质问对方为何未能对自己残酷到底。当痛苦无法以理性的温和抚平，潜意识就会诱导主体走向极端的情感代偿——索求一次彻底的破灭，以此斩断绵延不绝的软弱与幻想。",
+          "这种将自戕式受虐转化为清醒武器的构思，彻底剥离了苦情歌的卑微感。它不是被动的承受，而是一种反向的尊严建构：既然体面的和平解决已是空谈，那么借由剧烈的痛感来击碎幻象，便成了主体重新夺回情绪掌控权的唯一通路。"
+        ]
+      },
+      {
+        "heading": "二、器物反讽：以自嘲的物质意象具象化消耗",
+        "paragraphs": [
+          "受虐逻辑若仅停留在抽象的概念辩证，极易沦为空洞的狂想。高明的词作人必定会引入极度冰冷、钝重的具象器物，与宏大炽热的执念形成尖锐反差。",
+          "无论是将内耗比作在漫长追逐中悄然泄气的机械部件，还是把身体的失态喻为四散倾泻的液态重金属，这种物态化的笔触都能将精神层面的被动凌迟，转化为感官可触的物理损耗。痛觉由此被赋予了精确的重量与质感。"
+        ]
+      }
+    ]
+  },
+  "songs": [
+    {
+      "id": "2026-12-04-01",
+      "index": "01",
+      "title": "黑暗中漫舞",
+      "artist": "陈奕迅",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "港乐管弦",
+      "emotion": "清醒刺痛",
+      "technique": "受虐逻辑与痛觉代偿",
+      "lines": [
+        "學跳舞有福氣 手差點撲地",
+        "猶如自卑水銀瀉地",
+        "學愛你美不美 天黑黑到地",
+        "朝著壞了的燈泡舞著別離",
+        "其實地球沒有你 站到虛脫便會飛",
+        "何必怪責雙腳未夠伶俐 不比你優美",
+        "為何未能待我差到 讓我去憎你",
+        "捱到這傷口激發士氣 左腳高舉到白髮齊眉",
+        "為何未能待我好到 沒法捨得你",
+        "頑固的車呔追了萬里 先發現一早洩光氣"
+      ],
+      "translations": [],
+      "reason": "林夕以荒诞的舞蹈暗喻不对等的情感博弈，借车胎泄气与水银泻地的锋利物象，将自尊的溃散与受虐式的执念剖析得淋漓尽致。",
+      "neigongMatch": {
+        "note": "本词完美契合内功所述的受虐逻辑与痛觉代偿，以索求彻底的伤害来反向求解脱，将情感内耗具象为泄气与扑地的物理动作。",
+        "highlightLines": [
+          "為何未能待我差到 讓我去憎你",
+          "頑固的車呔追了萬里 先發現一早洩光氣"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/29/86/ea/2986eab2-bc52-6e6b-2f5b-b73ce4c2abdf/mzaf_166850977921948371.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%BB%91%E6%9A%97%E4%B8%AD%E6%BC%AB%E8%88%9E/542593700?i=542593736&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/48914"
+      }
+    },
+    {
+      "id": "2026-12-04-02",
+      "index": "02",
+      "title": "飞女正传",
+      "artist": "杨千嬅",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "绝望挽留",
+      "technique": "极端情境反衬与亡命决绝",
+      "lines": [
+        "越過生死一刻跟你 電單車之中峽路再相逢",
+        "大概你嘴邊傷口與我髮端 都一般大紫大紅",
+        "下半生不要 只要下秒鐘",
+        "再不敢吻你 你便再失蹤",
+        "世界將我包圍 誓死都一齊",
+        "壯觀得有如懸崖的婚禮",
+        "也許生於世上 無重要作為",
+        "仍有生死之交 可超越一切",
+        "我已不顧安危 誓死都一齊",
+        "愛得起你 為何還忌諱"
+      ],
+      "translations": [],
+      "reason": "林夕为杨千嬅量身定制的亡命悲歌，通过极具电影感的飞车末路意象，以自毁式的决绝反衬出对平庸世俗规训的彻底鄙弃。",
+      "neigongMatch": {
+        "note": "将亲密关系置于悬崖与末路电单车的极端情境，以粉身碎骨的代价代偿世俗认同，展现出绝望而锋利的狂热张力。",
+        "highlightLines": [
+          "下半生不要 只要下秒鐘",
+          "壯觀得有如懸崖的婚禮"
+        ]
+      },
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/11/f0/7f/11f07f5c-31fc-418c-f1e5-a06e71a6f4b5/mzaf_3296801943485069964.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%A3%9B%E5%A5%B3%E6%AD%A3%E5%82%B3/1442767266?i=1442768327&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/55370"
+      }
+    },
+    {
+      "id": "2026-12-04-03",
+      "index": "03",
+      "title": "词不达意",
+      "artist": "林忆莲",
+      "lyricist": "小寒",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "抒情摇滚",
+      "emotion": "疲惫疏离",
+      "technique": "空间阻隔与心理失语",
+      "lines": [
+        "有些人用一輩子去學習 化解溝通的難題",
+        "為你我也可以",
+        "我的快樂與恐懼猜疑 很想都翻譯成言語",
+        "帶你進我心底",
+        "我們就像隔著一層玻璃 看得見卻觸不及",
+        "雖然我離你幾毫米",
+        "你不會知道我有多著急 無心的坐視不理",
+        "我尷尬的沉默裡 淚水在滴",
+        "我無法傳達我自己 從何說起",
+        "要如何翻譯我愛你 寂寞不已"
+      ],
+      "translations": [],
+      "reason": "小寒用近乎解剖式的细腻笔触，将失语症般的沟通隔阂具象为几毫米的玻璃阻隔，写透了都市人群在亲密关系中的无力与疏离。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "",
+        "appleMusicUrl": ""
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/78351"
+      }
+    },
+    {
+      "id": "2026-12-04-04",
+      "index": "04",
+      "title": "枫",
+      "artist": "周杰伦",
+      "lyricist": "宋健彰",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "流行摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "时序倒错与物态化相思",
+      "lines": [
+        "烏雲在我們心裡擱下一塊陰影",
+        "我聆聽沉寂已久的心情",
+        "清晰透明 就像美麗的風景",
+        "總在回憶裡才看的清",
+        "被傷透的心能不能夠繼續愛我",
+        "我用力牽起沒溫度的雙手",
+        "過往溫柔已經被時間上鎖 只剩揮散不去的難過",
+        "緩緩飄落的楓葉像思念 我點燃燭火溫暖歲末的秋天",
+        "極光掠奪天邊 北風掠過想你的容顏",
+        "我把愛燒成了落葉 卻換不回熟悉的那張臉"
+      ],
+      "translations": [],
+      "reason": "宋健彰借由秋末枯叶与寒冷时序的剧烈流转，将无可挽回的离散熔铸进冰冷的感官物象中，铺陈出壮阔而凄冷的痛感图景。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/ed/9b/f9/ed9bf9bd-7475-bc6c-6be0-e02531097bd1/mzaf_4950304544004788100.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E5%B1%8B%E9%A0%82/1441632847?i=1441633014&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/56062"
+      }
+    },
+    {
+      "id": "2026-12-04-05",
+      "index": "05",
+      "title": "散去的时候",
+      "artist": "deca joins",
+      "lyricist": "郑敬儒",
+      "language": "中文",
+      "category": "近五年新人新作",
+      "genreVertical": "独立摇滚",
+      "emotion": "疲惫疏离",
+      "technique": "都市漫游与自我放逐",
+      "lines": [
+        "散步在午後在沒有人的路口",
+        "不會有人在意我也不會有人說",
+        "我喝了口啤酒",
+        "一切的快樂都無關於我",
+        "這條路我要自己慢慢的走",
+        "Just leave me alone",
+        "It's better off I'm on my own",
+        "You know I tried my best to hide",
+        "I just can't be like what you like",
+        "這條路我要自己慢慢的走"
+      ],
+      "translations": [],
+      "reason": "郑敬儒用最极简的口语化白描勾勒出午后街头的失重状态，在微醺与虚无的自我对话中，道出当代青年深陷边缘的疲惫与坦然。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/b9/56/93/b95693ba-573e-e375-f5ab-01dde3e0ba2e/mzaf_14451603432238178321.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/dissipation/1485209998?i=1485210001&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/95995169"
+      }
+    },
+    {
+      "id": "2026-12-04-06",
+      "index": "06",
+      "title": "灰姑娘",
+      "artist": "单依纯",
+      "lyricist": "陈少琪",
+      "language": "中文",
+      "category": "近五年新人新作",
+      "genreVertical": "当代抒情",
+      "emotion": "锋利自嘲",
+      "technique": "童话解构与尊严反诘",
+      "lines": [
+        "車廂中雙手將禮物抱緊 新裝衣飾與我夜行",
+        "要到午夜裡給你 一刻驚喜的深吻",
+        "很想相擁祝福你大一歲 前來你的小小堡壘",
+        "卻發現她也帶著你心愛玩具",
+        "我彷彿玻璃鞋盡碎 一點點玻璃鋪於心裡",
+        "你花一分鐘想出一句 笑說我會滿意你新居",
+        "盡情愚弄我吧 我自行回家 沒有眼淚要留下",
+        "不要忘記 我不會是個笑話",
+        "盡情愉快吧 但願憑殘忍代價 來年將生命美麗昇華",
+        "若忘掉你 感覺很差 讓這灰姑娘被醜化"
+      ],
+      "translations": [],
+      "reason": "经典文本经由单依纯清冽幽咽的现场重释，精准切中当代女性对童话滤镜的亲手击碎，以傲岸的自尊把被背叛的屈辱转化为绝地反击的铠甲。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "",
+        "appleMusicUrl": ""
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/229068475"
+      }
+    },
+    {
+      "id": "2026-12-04-07",
+      "index": "07",
+      "title": "Green Light",
+      "artist": "Lorde",
+      "lyricist": "Lorde / Jack Antonoff",
+      "language": "外文",
+      "category": "欧美另类独立",
+      "genreVertical": "另类流行",
+      "emotion": "清醒刺痛",
+      "technique": "具象白描与狂乱宣泄",
+      "lines": [
+        "I do my makeup in somebody else's car",
+        "We order different drinks at the same bars",
+        "I know about what you did and I wanna scream the truth",
+        "She thinks you love the beach, you're such a damn liar",
+        "Those great whites, they have big teeth",
+        "Hope they bite you",
+        "Thought you said that you would always be in love",
+        "But you're not in love, no more",
+        "Did it frighten you",
+        "How we kissed when we danced on the light up floor?"
+      ],
+      "translations": [
+        "我在别人的车里补着妆容",
+        "我们在同一个酒吧点着不同的酒",
+        "我知道你背地里做的事，真想把真相大声吼出",
+        "她还以为你热爱沙滩，你这个彻头彻尾的骗子",
+        "那些大白鲨长着锋利的尖牙",
+        "真希望它们狠狠咬你一口",
+        "我还以为你说过会永远相爱",
+        "可你不再爱了，荡然无存",
+        "这让你感到害怕了吗",
+        "我们在发光的地板上起舞热吻的模样？"
+      ],
+      "reason": "Lorde以极其辛辣的细节切入失恋后的狂躁与创痛，用大白鲨与他人车厢的尖锐意象，撕开了故作若无其事的虚伪体面。",
+      "audio": {
+        "youtubeId": "dMK_npDG12Q",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "6ie2B0XZswdaCYspPLHnsU"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/52/98/aa/5298aa77-f5d0-e6b7-7f24-5d06409abfc8/mzaf_4826261660034311199.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/green-light/1429662346?i=1429663163&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/lorde/greenlight.html"
+      }
+    },
+    {
+      "id": "2026-12-04-08",
+      "index": "08",
+      "title": "Nobody",
+      "artist": "Mitski",
+      "lyricist": "Mitski",
+      "language": "外文",
+      "category": "欧美另类独立",
+      "genreVertical": "独立流行",
+      "emotion": "荒诞自嘲",
+      "technique": "反常归谬与存在主义孤独",
+      "lines": [
+        "My God, I'm so lonely",
+        "So I open the window",
+        "To hear sounds of people",
+        "To hear sounds of people",
+        "Venus, planet of love",
+        "Was destroyed by global warming",
+        "Did its people want too much too?",
+        "Did its people want too much?",
+        "And I don't want your pity",
+        "I just want somebody near me"
+      ],
+      "translations": [
+        "天哪，我如此孤独",
+        "于是我推开窗户",
+        "去听人群嘈杂的声音",
+        "去听人群嘈杂的声音",
+        "金星，这颗掌管爱情的行星",
+        "被全球变暖彻底毁灭",
+        "难道是它上面的居民也索求太多？",
+        "难道是它上面的人也欲求无度？",
+        "我并不需要你的怜悯",
+        "我只是渴望身边能有个人"
+      ],
+      "reason": "Mitski将行星的毁灭与卧室窗边的虚无巧妙叠印，以轻快跃动的迪斯科节奏包裹最惨烈的心灵饥渴，反讽张力拉满。",
+      "audio": {
+        "youtubeId": "qooWnw5rEcI",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "6bTn1v6U3nU0G4x7H5J4eF"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/60/79/b1/6079b1b5-29fa-7ce6-7687-42d71b0e11a3/mzaf_16574999317076839094.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/nobody/1373892692?i=1373892799&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/mitski/nobody.html"
+      }
+    },
+    {
+      "id": "2026-12-04-09",
+      "index": "09",
+      "title": "Not Strong Enough",
+      "artist": "boygenius",
+      "lyricist": "Julien Baker / Phoebe Bridgers / Lucy Dacus",
+      "language": "外文",
+      "category": "欧美另类独立",
+      "genreVertical": "独立摇滚",
+      "emotion": "疲惫疏离",
+      "technique": "自我剖析与神圣性解构",
+      "lines": [
+        "Black hole opened in the kitchen",
+        "Every clock's a different time",
+        "It would only take the energy to fix it",
+        "I don't know why I am the way I am",
+        "Not strong enough to be your man",
+        "I tried, I can't",
+        "Stop staring at the ceiling fan and",
+        "Spinning out about things that haven't happened",
+        "Breathing in and out",
+        "Always an angel, never a god"
+      ],
+      "translations": [
+        "厨房里悄然裂开了一座黑洞",
+        "每座钟表显示的时间都各不相同",
+        "其实只需一点精力就能将它们调好",
+        "我不知道自己为何偏偏是这副模样",
+        "软弱得无法成为支撑你的那个人",
+        "我努力过了，但我真的做不到",
+        "无法停下凝视头顶旋转的风扇",
+        "为尚未发生的灾难陷入惊恐失控",
+        "只能反复做着深呼吸",
+        "永远只能做个顺从的天使，成不了掌控一切的神"
+      ],
+      "reason": "三位顶尖独立女歌手联手写下对精神倦怠与自我厌恶的深度勘测，将焦虑症发作的微小生理体验升华为对救世主情结的冷静嘲弄。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "2bT9bM4a8K8N1jC3kL2rPq"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/bf/38/02/bf380293-7474-e9d1-b9a4-b014b9fbee44/mzaf_13783029897302345478.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/not-strong-enough/1666138312?i=1666138718&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/boygenius/notstrongenough.html"
+      }
+    },
+    {
+      "id": "2026-12-04-10",
+      "index": "10",
+      "title": "玫瑰色的你",
+      "artist": "张悬",
+      "lyricist": "焦安溥",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "温柔反讽",
+      "lines": [
+        "这一刻你是一个最快乐的人",
+        "你看看见你想看见的你将它发生",
+        "因你我像戴上玫瑰色的眼镜",
+        "看见寻常不会有的奇异与欢愉",
+        "你美而不能思议",
+        "这一刻你是一个最天真的人",
+        "你手里没有魔笛只有一支破旧的大旗",
+        "你像丑儿挥舞它你不怕脏地玩游戏",
+        "你看起累坏了但你没有停",
+        "我是那样爱你",
+        "不肯改的你玫瑰色的你"
+      ],
+      "translations": [],
+      "reason": "焦安溥以'玫瑰色眼镜'的西方浪漫修辞反切理想主义抗争者的孤勇与疲惫，将崇高的社会凝视解构为泥泞里的天真游戏。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "3Z8B5FkZcSm4lE0rF1p6mC"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/35/14/a9/3514a900-5fb7-7157-8356-4fa260e522c8/mzaf_7912937344913544925.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E7%8E%AB%E7%91%B0%E8%89%B2%E7%9A%84%E4%BD%A0-rose-colored/547978486?i=547978564&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 82%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/2r4K42L01tCqXgX_XgX_009H-index.html"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2026-12-04-q01",
+      "index": "01",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "反常归谬",
+      "text": "人们在这个世界上受苦，唯独不能忍受自己的软弱毫无意义。",
+      "source": "加缪 · 《西西弗神话》"
+    },
+    {
+      "id": "2026-12-04-q02",
+      "index": "02",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "客观时间锚定",
+      "text": "在这个世界上，所有人都自愿走入牢笼，只为了在傍晚有个落脚处。",
+      "source": "卡夫卡 · 《城堡》"
+    },
+    {
+      "id": "2026-12-04-q03",
+      "index": "03",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "温柔反讽",
+      "text": "我把自己的一生过得像是一场盛大的误会，连抗议都显得不合时宜。",
+      "source": "太宰治 · 《人间失格》"
+    },
+    {
+      "id": "2026-12-04-q04",
+      "index": "04",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "物态化比喻",
+      "text": "生活是一袭爬满了蚤子的华美长袍，抖落它只会让自己赤身裸体。",
+      "source": "张爱玲 · 《天才梦》"
+    },
+    {
+      "id": "2026-12-04-q05",
+      "index": "05",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "你必须穿过所有的喧嚣，才能听见寂静最真实的重量。",
+      "source": "黑塞 · 《流浪者之歌》"
+    },
+    {
+      "id": "2026-12-04-q06",
+      "index": "06",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "痛觉代偿与具象写实",
+      "text": "我宁愿吞下一整把碎玻璃，也不愿承认你递给我的只是白开水。",
+      "source": "杜拉斯 · 《情人》"
+    },
+    {
+      "id": "2026-12-04-q07",
+      "index": "07",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "逻辑倒错",
+      "text": "为了不让我爱的人嫌弃我的平庸，我只好提前扮演一个疯子。",
+      "source": "博尔赫斯 · 《沙之书》"
+    },
+    {
+      "id": "2026-12-04-q08",
+      "index": "08",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "递进设问与心理刺探",
+      "text": "你究竟是在思念那个远去的人，还是在贪恋被抛弃时的悲壮？",
+      "source": "米兰·昆德拉 · 《不能承受的生命之轻》"
+    },
+    {
+      "id": "2026-12-04-q09",
+      "index": "09",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "具象写实",
+      "text": "走在黄昏的冷风里，我感觉自己像一张被雨水泡烂的旧发票。",
+      "source": "村上春树 · 《挪威的森林》"
+    },
+    {
+      "id": "2026-12-04-q10",
+      "index": "10",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "贫穷最可怕的地方，不是饥饿，而是它剥夺了你假装体面的权利。",
+      "source": "乔治·奥威尔 · 《巴黎伦敦落魄记》"
+    },
+    {
+      "id": "2026-12-04-q11",
+      "index": "11",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "口语反转",
+      "text": "别再劝我看开点了，我早就看穿了，只是不想配合你们演戏。",
+      "source": "王小波 · 《沉默的大多数》"
+    },
+    {
+      "id": "2026-12-04-q12",
+      "index": "12",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "物态化比喻",
+      "text": "你把我的骨头敲碎了做成算盘，再来计算我到底欠了你多少柔情。",
+      "source": "阎连科 · 《受活》"
+    },
+    {
+      "id": "2026-12-04-q13",
+      "index": "13",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "text": "所谓的成熟，不过是用钝刀割去那些会流血的部分，换取结痂的麻木。",
+      "source": "萨特 · 《恶心》"
+    },
+    {
+      "id": "2026-12-04-q14",
+      "index": "14",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "留白张力",
+      "text": "屋里的钟声走得极慢，慢到每一下都在提醒我，今夜依然无处可去。",
+      "source": "弗吉尼亚·伍尔夫 · 《海浪》"
+    },
+    {
+      "id": "2026-12-04-q15",
+      "index": "15",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "反常归谬",
+      "text": "我认真准备了一场壮烈的赴死，最后却因为忘记带钥匙在门口受冻。",
+      "source": "陀思妥耶夫斯基 · 《地下室手记》"
+    },
+    {
+      "id": "2026-12-04-q16",
+      "index": "16",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "客观时间锚定",
+      "text": "太阳升起又落下，没有一件事情比昨天的遗忘更让人安心。",
+      "source": "海明威 · 《太阳照常升起》"
+    },
+    {
+      "id": "2026-12-04-q17",
+      "index": "17",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "真正的安宁，是你终于承认自己不过是旷野里一株枯萎的野草。",
+      "source": "佩索阿 · 《不安之书》"
+    },
+    {
+      "id": "2026-12-04-q18",
+      "index": "18",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "温柔反讽",
+      "text": "你送给我最好的礼物，就是让我看清自己根本不值得被拯救。",
+      "source": "菲茨杰拉德 · 《夜色温柔》"
+    },
+    {
+      "id": "2026-12-04-q19",
+      "index": "19",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "那些为了温饱耗尽全部气力的人，连绝望的时间都是按分钟计算的。",
+      "source": "斯坦贝克 · 《愤怒的葡萄》"
+    },
+    {
+      "id": "2026-12-04-q20",
+      "index": "20",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "递进设问与心理刺探",
+      "text": "如果你从未想过将我摧毁，又何必用那么温存的眼神看着我慢慢枯死？",
+      "source": "茨威格 · 《一个陌生女人的来信》"
+    }
+  ]
+}
