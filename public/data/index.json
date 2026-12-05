@@ -1,7 +1,15 @@
 {
-  "latest": "2026-12-04",
-  "updatedAt": "2026-12-04T01:56:38.550Z",
+  "latest": "2026-12-05",
+  "updatedAt": "2026-12-05T01:00:38.756Z",
   "issues": [
+    {
+      "date": "2026-12-05",
+      "displayDate": "2026年12月5日 星期六",
+      "neigongTitle": "器物隐喻与具象投射：将无形关系锚定于物理实体",
+      "coreTechnique": "器物隐喻与具象投射",
+      "songCount": 10,
+      "quoteCount": 20
+    },
     {
       "date": "2026-12-04",
       "displayDate": "2026年12月4日 星期五",
