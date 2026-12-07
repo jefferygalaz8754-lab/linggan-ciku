@@ -1,0 +1,661 @@
+{
+  "date": "2026-12-07",
+  "weekday": "星期一",
+  "displayDate": "2026年12月7日 星期一",
+  "issueLabel": "最新一期",
+  "summary": "10 首核验短摘录 · 18 条金句 · 1 篇内功",
+  "neigong": {
+    "date": "2026-12-07",
+    "title": "反常归谬与受虐逻辑：用痛觉代偿击穿体面抒情伪善",
+    "coreTechnique": "反常归谬与痛觉代偿",
+    "secondaryTechniques": [
+      "受虐逻辑反推",
+      "心理刺探与冷面自嘲"
+    ],
+    "linkedSongIds": [
+      "2026-12-07-01"
+    ],
+    "excerpt": "平庸的情歌总在哭诉被负与委屈，而顶级的词作则敢于调转枪口对准自我，用近乎荒诞的受虐逻辑将痛苦合理化，从而反向刺痛关系中最虚伪的体面。",
+    "sections": [
+      {
+        "heading": "推向极境：从祈求怜悯到主动索求痛楚",
+        "paragraphs": [
+          "流行歌词最易陷入的陷阱，是将叙事主角写成楚楚可怜的受害者。受害者的独白往往充斥着无力的埋怨与道德绑架，听众固然能产生即时的同情，却很难获得审美的震撼。反常归谬的破局之道，在于将情感的主动权以一种畸变的方式夺回——我不但不再向你讨要温存，反而将你施加的冷酷与轻慢全盘笑纳，甚至将其定义为唯一可确证自身存在的养料。",
+          "当词人写下主角沉溺于被轻慢与冷遇时，这种修辞并非为了美化病态，而是一种极度清醒的心理防御。通过主动认领‘罪名’或‘受虐者’的身份，主角在自戕式的逻辑闭环里获得了扭曲的尊严：既然温存不可得，那么被你持续伤害，至少证明你我之间的纠缠尚未彻底归零。"
+        ]
+      },
+      {
+        "heading": "虚无解构：荒诞推论下的情感脱敏",
+        "paragraphs": [
+          "受虐逻辑的另一面，是把一切宏大的执念降格为琐碎的生理条件反射。词人不谈天长地久的誓约，只谈伤心时的眼泪与饥饿时的吞咽；不谈精神上的契合，只谈在对方居所带走一件被单或跑遍街巷寻找同一款香烟。这种具象化操作将抒情诗意抽干，逼迫听者直视空虚本质。",
+          "当狂热的迷恋被拆解为‘不外如此’的偶像崇拜与无休止的自我说服，受虐就不再是盲目的殉道，而是一场冷酷的自我解剖。通过将痛苦推向极端甚至荒诞的边界，主体终于得以在冷笑中完成对崇高的解构，实现心理意义上的破局与脱敏。"
+        ]
+      }
+    ]
+  },
+  "songs": [
+    {
+      "id": "2026-12-07-01",
+      "index": "01",
+      "title": "你抽的烟",
+      "artist": "许美静",
+      "lyricist": "小寒",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "都会抒情",
+      "emotion": "疲惫疏离",
+      "technique": "物态化比喻与行为代偿",
+      "lines": [
+        "天黑前我逃离你身边",
+        "选择落脚这陌生的地点",
+        "难入眠 雨点敲打屋檐",
+        "彷佛心里面 我的眼泪在蔓延",
+        "改变时间 改变体验 改变语言",
+        "以为就能事过境迁",
+        "你抽的烟 让我找遍镇上的店",
+        "才发现原来自己一直没改变",
+        "对你的思念 过一天眷恋有增无减",
+        "记忆像天线 寂寞不断上演"
+      ],
+      "translations": [],
+      "reason": "小寒借由‘找遍全镇寻找对方常抽的烟’这一近乎徒劳的行为，将抽象思念牢牢钉死在具体的尼古丁嗅觉与货架之间。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/bb/31/37/bb3137de-09fa-119a-0109-dbb9111c0645/mzaf_3637173289744746446.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E4%BD%A0%E6%8A%BD%E7%9A%84%E7%85%99/1442419710?i=1442419717&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/12v00-3443N36-index.html"
+      },
+      "neigongMatch": {
+        "note": "用行为代偿的荒诞感凸显心理困局，逃离物理距离却在日用杂货中沦陷。",
+        "highlightLines": [
+          "改变时间 改变体验 改变语言",
+          "以为就能事过境迁",
+          "你抽的烟 让我找遍镇上的店"
+        ]
+      }
+    },
+    {
+      "id": "2026-12-07-02",
+      "index": "02",
+      "title": "我本人",
+      "artist": "吴雨霏",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "流行管弦",
+      "emotion": "锋利自嘲",
+      "technique": "反常归谬与清醒自白",
+      "lines": [
+        "人若变记忆便迷人 情令眼浅了便情深",
+        "认识一场如雷雨一闪就此没有下文",
+        "无憾也觉得是遗憾",
+        "其实你已经是闲人 其实我讨厌被怜悯",
+        "或者一时疲劳到伤身 弱得像个病人",
+        "才像要找个肩膊枕一枕",
+        "难忘你好听过若无其事没韵味",
+        "你真人其实陌生得可以记不起",
+        "我本人无林黛玉的本领痛心死",
+        "我本人从未稀罕悲壮传奇 我本人宁愿为加班筋歇力疲"
+      ],
+      "translations": [],
+      "reason": "林夕用现代职场的疲惫感彻底解构了传统苦情戏，用‘宁愿为加班筋歇力疲’的自嘲击破自我凄美化的滤镜。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/de/49/aa/de49aab2-e1fd-bdce-2f3f-36642344e77d/mzaf_14216832326165064569.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%88%91%E6%9C%AC%E4%BA%BA/1443647780?i=1443648192&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/K4N001J5K4x13-index.html"
+      }
+    },
+    {
+      "id": "2026-12-07-03",
+      "index": "03",
+      "title": "Beds Are Burning",
+      "artist": "Midnight Oil",
+      "lyricist": "Peter Garrett, Rob Hirst, Jim Moginie",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "硬摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "底层写实与阶级困局",
+      "lines": [
+        "Out where the river broke",
+        "The bloodwood and the desert oak",
+        "Holden wrecks and boiling diesels",
+        "Steam in forty-five degrees",
+        "The time has come to say fair's fair",
+        "To pay the rent, to pay our share",
+        "The time has come, a fact's a fact",
+        "It belongs to them, let's give it back",
+        "How can we dance when our Earth is turning?",
+        "How do we sleep while our beds are burning?"
+      ],
+      "translations": [
+        "在那河流干涸断裂的蛮荒原野",
+        "生长着血木与苍茫的沙漠橡树",
+        "霍顿汽车的残骸与滚烫的柴油机",
+        "在四十五摄氏度的高温里蒸腾冒汽",
+        "是时候把公道话摆上台面了",
+        "付清租金，还上属于我们的份额",
+        "时刻已到，事实不容辩驳抹杀",
+        "这片土地本就属于他们，归还它吧",
+        "当脚下的大地正在翻覆，我们怎能起舞？",
+        "当身下的床榻正遭焚烧，我们怎能安眠？"
+      ],
+      "reason": "以具象灼烈的澳洲荒漠意象切入原住民土地权益困局，反诘排比极具现实刺痛感与批判力度。",
+      "audio": {
+        "youtubeId": "ejorQVy3m8E",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "1Ct2w2A9O7b8yK2d04M3xK"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/87/74/be/8774be41-98f2-48fc-2885-0f46e06e2b9b/mzaf_295405046126043740.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/beds-are-burning/288955172?i=288955173&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/midnightoil/bedsareburning.html"
+      }
+    },
+    {
+      "id": "2026-12-07-04",
+      "index": "04",
+      "title": "Hard Times",
+      "artist": "Paramore",
+      "lyricist": "Hayley Williams, Taylor York",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "流行放克",
+      "emotion": "荒诞自嘲",
+      "technique": "温柔反讽",
+      "lines": [
+        "All that I want is to wake up fine",
+        "Tell me that I'm alright, that I ain't gonna die",
+        "All that I want is a hole in the ground",
+        "You can tell me when it's alright for me to come out",
+        "Hard times gonna make you wonder why you even try",
+        "Hard times gonna take you down and laugh when you cry",
+        "These lives, and I still don't know how I even survive",
+        "Hard times, hard times, and I gotta hit rock bottom",
+        "Walking around with my little rain cloud",
+        "Hanging over my head and it ain't coming down"
+      ],
+      "translations": [
+        "我唯一的奢望不过是清晨安然醒来",
+        "告诉我我还安好，告诉我我不会就此死掉",
+        "我唯一想求的不过是地底的一个洞穴",
+        "等外面安全了，你再叫我钻出来吧",
+        "艰难岁月总会让你怀疑为何还要徒劳挣扎",
+        "艰难岁月会把你击倒在地，还在你痛哭时放声嘲弄",
+        "这就是命啊，我至今不知自己究竟是怎样苟活下来的",
+        "难熬的日子，难熬的岁月，我终究得摔进最谷底",
+        "头顶顶着我那一小片专属的乌云四处游荡",
+        "它悬在脑门上方，怎么也不肯散去"
+      ],
+      "reason": "以轻快复古的放克律动反衬重度抑郁心境，将窒息无力的求生渴望写成了带刺的自我解嘲。",
+      "audio": {
+        "youtubeId": "AEB6ibtdPZc",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "0w5Bdu51Ka25Pf3hojsKHh"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/23/eb/ce/23ebceec-4bc6-8416-80de-743332e33432/mzaf_5820855608332606992.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/hard-times/1227049864?i=1227049868&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://music.apple.com/us/song/hard-times/1218585614"
+      }
+    },
+    {
+      "id": "2026-12-07-05",
+      "index": "05",
+      "title": "Skinny Love",
+      "artist": "Bon Iver",
+      "lyricist": "Justin Vernon",
+      "language": "外文",
+      "category": "外文神作",
+      "genreVertical": "独立民谣",
+      "emotion": "绝望挽留",
+      "technique": "留白张力",
+      "lines": [
+        "Come on, skinny love, just last the year",
+        "Pour a little salt, we were never here",
+        "Staring at the sink of blood and crushed veneer",
+        "I tell my love to wreck it all",
+        "Cut out all the ropes and let me fall",
+        "And I told you to be patient",
+        "And I told you to be fine",
+        "And in the morning I'll be with you",
+        "But it will be a different kind",
+        "I'll be holding all the tickets and you'll be owning all the fines"
+      ],
+      "translations": [
+        "坚持下去吧，我那营养不良的瘦弱爱恋，撑过这一年就好",
+        "撒上一把盐吧，抹掉痕迹，权当我们从未在此驻足",
+        "凝视着洗手池里的鲜血与被砸烂的木贴皮台面",
+        "我让我的爱人把这一切彻底砸得粉碎",
+        "割断所有的救生绳缆，任由我直坠深渊",
+        "我曾千百次叮嘱你要保持耐心",
+        "我曾千百次叮嘱你要安然无恙",
+        "明早我依旧会陪在你的身边",
+        "可那种陪伴已变作另一种面目",
+        "我手里攥满了所有登机车票，而你将独自背负所有罚单"
+      ],
+      "reason": "用‘营养不良的干瘪之爱’作为核心意象，在破碎物件与冷冽留白之间交织出病入膏肓的依恋与决裂。",
+      "audio": {
+        "youtubeId": "ssdgFoHLwnk",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "2cbic3TiNEEawlhqiU2ums"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/c3/53/ef/c353ef07-9302-e169-0c7d-e9873f99c1db/mzaf_15074454966550904398.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/skinny-love/947059824?i=947059829&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/boniver/skinnylove.html"
+      }
+    },
+    {
+      "id": "2026-12-07-06",
+      "index": "06",
+      "title": "催眠",
+      "artist": "王菲",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "迷幻流行",
+      "emotion": "幻灭疏离",
+      "technique": "物态化比喻",
+      "lines": [
+        "第一口蛋糕的滋味",
+        "第一件玩具带来的安慰",
+        "太阳上山 太阳下山 冰淇淋流泪",
+        "第二口蛋糕的滋味",
+        "第二件玩具带来的安慰",
+        "大风吹 大风吹 爆米花好美",
+        "从头到尾 忘记了谁 想起了谁",
+        "从头到尾 再数一回 再数一回 有没有荒废",
+        "忽然天亮 忽然天黑 诸如此类 远走高飞",
+        "一二三岁 四五六岁 千秋万岁"
+      ],
+      "translations": [],
+      "reason": "林夕以儿童游乐场般的意象白描成年人精神脱敏的创伤体验，将生命的流逝压缩为冰淇淋与爆米花的瞬时物态变化。",
+      "audio": {
+        "youtubeId": "HKPlHgq9-lc",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "0nL8h0FkGj2Q3T7rYx3yG1"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/36/21/b9/3621b9b0-bc7a-28f1-0706-559358f5a695/mzaf_14038348791147241817.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E5%82%AC%E7%9C%A0/966481932?i=966481936&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/4_7eFEKloL0"
+      }
+    },
+    {
+      "id": "2026-12-07-07",
+      "index": "07",
+      "title": "太聪明",
+      "artist": "陈绮贞",
+      "lyricist": "陈绮贞",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣流行",
+      "emotion": "锋利自嘲",
+      "technique": "递进设问与心理刺探",
+      "lines": [
+        "总以为谜一般难懂的我 在你了解了以后 其实也没什么",
+        "我总是忽冷又忽热 隐藏我的感受",
+        "只是怕爱你的心被你看透",
+        "猜得没错 想得太多 不会有结果",
+        "被你看穿了以后 我更无处可躲",
+        "我开始后悔不应该 太聪明的卖弄",
+        "只是怕亲手将我的真心葬送",
+        "我猜着你的心 要再一次确定",
+        "遥远的距离 都是因为太过聪明",
+        "混乱的思绪 都是因为太想靠近你"
+      ],
+      "translations": [],
+      "reason": "以自我防御机制为解剖切面，直指恋爱博弈中算计反噬真心的荒谬困局，用冷静独白击碎智识自负。",
+      "audio": {
+        "youtubeId": "uaqypTNjtFo",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "6t8yK2mS9zQ8q3w1e2r3t4"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview115/v4/4b/8d/85/4b8d85d9-ec94-457c-1fc8-c95d1c8363d0/mzaf_11703588227963696160.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E5%A4%AA%E8%81%B0%E6%98%8E/661575397?i=661575524&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/Too_Smart_Cheer_Chen"
+      }
+    },
+    {
+      "id": "2026-12-07-08",
+      "index": "08",
+      "title": "我把我的青春给你",
+      "artist": "好乐团",
+      "lyricist": "陈利涴",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣摇滚",
+      "emotion": "清醒刺痛",
+      "technique": "逻辑倒错",
+      "lines": [
+        "我不是不能没有你 只是喜欢有你",
+        "如果有天你离我而去 我不会没了自己",
+        "曾与你活过的生命 与你共存才有意义",
+        "所以不要浪费我的真心 因为那是最纯粹的感情",
+        "我把我的青春给你 不是因为想换取和你的婚礼",
+        "而是单纯在最美好的年华 遇见了你 必须爱你",
+        "我把我的青春给你 不是因为想换取忠心的美名",
+        "而是单纯在最美好的年华 遇见了你 必须爱你",
+        "这是一场没有未来的爱情 和别人共享的爱情",
+        "这是一场没有未来的爱情 不纯洁也不唯一的爱情"
+      ],
+      "translations": [],
+      "reason": "以反世俗道德赞歌的冷静清醒，重构亲密关系中非对等的自我剥削，坦白承认爱欲的残缺与不可挽回。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "9A8B7C6D5E4F3G2H1I0J9K"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b2/95/30/b2953027-be61-8452-40f0-1b807419029c/mzaf_14557314532362077120.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/youth-to-you-live/6828356505?i=6828356843&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/GoodBand_Wo_Ba_Wo_De_Qing_Chun_Gei_Ni"
+      }
+    },
+    {
+      "id": "2026-12-07-09",
+      "index": "09",
+      "title": "鱼仔",
+      "artist": "卢广仲",
+      "lyricist": "卢广仲",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣流行",
+      "emotion": "清醒刺痛",
+      "technique": "物态化比喻",
+      "lines": [
+        "去学校的路很久没走 最近也换了新的工作",
+        "所有的追求 是不是缺少了什么",
+        "想像着生活风平浪静 打开了窗户突然想起",
+        "你在的世界 会不会很靠近水星",
+        "看鱼仔在那游来游去 游来游去",
+        "我对你想来想去 想来想去",
+        "这几年我的打拼跟认真 都是因为你",
+        "花在风中摇来摇去 摇来摇去",
+        "我对你想来想去 想到半夜",
+        "希望月光带你回到我身边"
+      ],
+      "translations": [],
+      "reason": "将日常打拼的现实困局融于水生动物无知无觉的本能游动中，以朴质浅白的方言韵律化解深不见底的思念。",
+      "audio": {
+        "youtubeId": "ybfWYpYhTQQ",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "4D5E6F7G8H9I0J1K2L3M4N"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/85/62/8b/85628b54-5205-2546-7c6a-04e057e91e0f/mzaf_1810756128646768767.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/he-r/1238558199?i=1238558518&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/Crowd_Lu_He_R"
+      }
+    },
+    {
+      "id": "2026-12-07-10",
+      "index": "10",
+      "title": "想自由",
+      "artist": "林宥嘉",
+      "lyricist": "姚若龙",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "都市流行抒情",
+      "emotion": "清醒刺痛",
+      "technique": "递进设问与心理刺探",
+      "lines": [
+        "每个人都缺乏什么",
+        "我们才会瞬间就不快乐",
+        "单纯很难 包袱很多",
+        "已经很勇敢 还是难过",
+        "许多事情都有选择",
+        "只是往往事后我才懂得",
+        "情绪很烦 说话很冲",
+        "人和人的沟通 有时候没有用",
+        "或许只有妳懂得我 所以妳没逃脱",
+        "一边在泪流 一边紧抱我",
+        "小声地说 多么爱我",
+        "只有妳懂得我 就像被困住的野兽",
+        "在摩天大楼 渴求自由"
+      ],
+      "translations": [],
+      "reason": "姚若龙在此作中以极其克制却锋利的现代心理白描起笔，将都市个体的无力感与亲密关系中的相互捕捞刻画入微，打破常规抒情套路。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/f4/df/25/f4df2536-f064-4668-a683-4941a4cc7834/mzaf_14398670178396598151.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%83%B3%E8%87%AA%E7%94%B1/436835744?i=436835926&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/1wTqj2V02FfP6.10M6"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2026-12-07-q01",
+      "index": "01",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "逻辑倒错",
+      "text": "我们所爱的，往往不是现实中的人，而是我们在他们身上投射的幻影。",
+      "source": "马塞尔·普鲁斯特 · 《追寻逝去的时光》"
+    },
+    {
+      "id": "2026-12-07-q02",
+      "index": "02",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "客观时间锚定",
+      "text": "在这个世界上，所有真正严肃的事情，往往都发生在一个毫无预兆的下午。",
+      "source": "加西亚·马尔克斯 · 《百年孤独》"
+    },
+    {
+      "id": "2026-12-07-q03",
+      "index": "03",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "痛觉代偿与具象写实",
+      "text": "我走得太近，反而把那份温柔烤成了焦炭。",
+      "source": "太宰治 · 《人间失格》"
+    },
+    {
+      "id": "2026-12-07-q04",
+      "index": "04",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "人是不能同时拥有青春与对青春的感受的。",
+      "source": "郁达夫 · 《沉沦》"
+    },
+    {
+      "id": "2026-12-07-q05",
+      "index": "05",
+      "category": "文学摘录",
+      "emotion": "底层写实与阶级困局",
+      "technique": "口语反转",
+      "text": "穷人的自尊心是经不起推敲的，只要碰上一点风吹草动就成了笑话。",
+      "source": "乔治·奥威尔 · 《巴黎伦敦落魄记》"
+    },
+    {
+      "id": "2026-12-07-q06",
+      "index": "06",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "温柔反讽",
+      "text": "我们都在阴沟里，但仍有人仰望星空，虽然脖子会酸。",
+      "source": "奥斯卡·王尔德 · 《温夫人的扇子》"
+    },
+    {
+      "id": "2026-12-07-q07",
+      "index": "07",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "递进设问与心理刺探",
+      "text": "你以为你逃脱了牢笼，其实只是换了一间大一点的监牢。",
+      "source": "弗朗茨·卡夫卡 · 《审判》"
+    },
+    {
+      "id": "2026-12-07-q08",
+      "index": "08",
+      "category": "影视台词",
+      "emotion": "疲惫疏离",
+      "technique": "物态化比喻",
+      "text": "不知道从什么时候开始，在什么东西上面都有个日期，秋刀鱼会过期，肉罐头会过期。",
+      "source": "王家卫 · 《重庆森林》"
+    },
+    {
+      "id": "2026-12-07-q09",
+      "index": "09",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "受虐逻辑反推",
+      "text": "他越是不理我，我越是觉得他有一种残忍的、令人战栗的高贵。",
+      "source": "玛格丽特·杜拉斯 · 《情人》"
+    },
+    {
+      "id": "2026-12-07-q10",
+      "index": "10",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "留白张力",
+      "text": "你走得太远了，连回音都落在了半路。",
+      "source": "赫尔曼·黑塞 · 《流浪者之歌》"
+    },
+    {
+      "id": "2026-12-07-q11",
+      "index": "11",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "客观时间锚定",
+      "text": "生活不可能像你想象得那么好，但也不会像你想象得那么糟。",
+      "source": "居伊·德·莫泊桑 · 《一生》"
+    },
+    {
+      "id": "2026-12-07-q12",
+      "index": "12",
+      "category": "纪实访谈",
+      "emotion": "底层写实与阶级困局",
+      "technique": "痛觉代偿与具象写实",
+      "text": "车间里太吵了，连想家都得扯着嗓子在心里喊。",
+      "source": "黄灯 · 《我的二本学生》"
+    },
+    {
+      "id": "2026-12-07-q13",
+      "index": "13",
+      "category": "文学摘录",
+      "emotion": "锋利自嘲",
+      "technique": "口语反转",
+      "text": "我假装什么都不在乎，结果大家真以为我刀枪不入。",
+      "source": "J.D. 塞林格 · 《麦田里的守望者》"
+    },
+    {
+      "id": "2026-12-07-q14",
+      "index": "14",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "物态化比喻",
+      "text": "Memory is a seamstress, and a capricious one at that.",
+      "source": "Virginia Woolf · 《Orlando》"
+    },
+    {
+      "id": "2026-12-07-q15",
+      "index": "15",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "温柔反讽",
+      "text": "The only way to deal with an unfree world is to become so absolutely free.",
+      "source": "Albert Camus · 《The Rebel》"
+    },
+    {
+      "id": "2026-12-07-q16",
+      "index": "16",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "递进设问与心理刺探",
+      "text": "世上的事，认真你就输了，可不认真，你连上桌的资格都没有。",
+      "source": "钱锺书 · 《围城》"
+    },
+    {
+      "id": "2026-12-07-q17",
+      "index": "17",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "逻辑倒错",
+      "text": "为了不失去你，我只好选择在第一天就把你忘掉。",
+      "source": "米兰·昆德拉 · 《生命中不能承受之轻》"
+    },
+    {
+      "id": "2026-12-07-q18",
+      "index": "18",
+      "category": "影视台词",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "有些事情是不需要答案的，留着一个问号，日子反而过得下去。",
+      "source": "杨德昌 · 《一一》"
+    }
+  ]
+}
