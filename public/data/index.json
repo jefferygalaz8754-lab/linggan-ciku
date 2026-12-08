@@ -1,7 +1,15 @@
 {
-  "latest": "2026-12-07",
-  "updatedAt": "2026-12-07T00:45:27.745Z",
+  "latest": "2026-12-08",
+  "updatedAt": "2026-12-08T00:53:04.739Z",
   "issues": [
+    {
+      "date": "2026-12-08",
+      "displayDate": "2026年12月8日 星期二",
+      "neigongTitle": "错位反讽与病理透视：以冷峻度量解构抒情幻觉",
+      "coreTechnique": "病理化透视与契约置换",
+      "songCount": 10,
+      "quoteCount": 20
+    },
     {
       "date": "2026-12-07",
       "displayDate": "2026年12月7日 星期一",
