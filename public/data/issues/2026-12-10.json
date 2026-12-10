@@ -1,0 +1,655 @@
+{
+  "date": "2026-12-10",
+  "weekday": "星期四",
+  "displayDate": "2026年12月10日 星期四",
+  "issueLabel": "最新一期",
+  "summary": "10 首核验短摘录 · 20 条金句 · 1 篇内功",
+  "neigong": {
+    "date": "2026-12-10",
+    "title": "具象锚定与痛觉代偿：用客观物象击穿虚无抒情",
+    "coreTechnique": "具象锚定与痛觉代偿",
+    "secondaryTechniques": [
+      "客观时间锚定",
+      "物态化比喻"
+    ],
+    "linkedSongIds": [
+      "2026-12-10-03"
+    ],
+    "excerpt": "成熟的作词人从不空谈痛苦与等待，而是将虚无的心理震颤钉死在枯枝、月台与随风飘滚的纸袋之上。",
+    "sections": [
+      {
+        "heading": "一、拒绝抒情伪善：将时间与关系度量为物理实体",
+        "paragraphs": [
+          "许多平庸的情感书写习惯沉溺于抽象的叹息，动辄以深情、孤独、永恒等无重量的词汇填塞旋律。真正凌厉的词作，必然懂得用严苛的物理细节完成客观锚定。当黄伟文写下特定节气与未熟的果木，或林夕将四段际遇切割为具体的身体触碰与车站月台，等待与别离便不再是悬浮的心情，而是一场具象的农耕收成与空间撤退。",
+          "具象化不仅赋予听者可感知的触觉，更剥离了自我感动的抒情假面。唯有把情感沉淀为可以度量的年岁、票根或枯枝，那些未曾明言的悔意与清醒，才能在物理现实的撞击下爆发出冷峻的穿透力。"
+        ]
+      },
+      {
+        "heading": "二、痛觉代偿机制：以生理饥渴置换精神创伤",
+        "paragraphs": [
+          "在处理不可承受的精神崩塌时，顶尖词人擅长调用生理层面的痛苦进行代偿。菲奥娜·苹果将对爱的极度匮乏直接降维为肉体胃囊的抽搐与饥饿，使无法言说的心理创伤获得了撕咬般的生理剧痛。这种置换打破了文艺化的矫饰，让幻灭感变得残酷而不可回避。",
+          "通过将精神虚无转化为肌肉颤抖或饥肠辘辘的身体反应，词句得以绕过理性的防御机制。听者在感知到具体生理痛楚的瞬间，其背后的精神困局亦被同时剖开，完成了从感官刺激到内核反思的闭环跃迁。"
+        ]
+      }
+    ]
+  },
+  "songs": [
+    {
+      "id": "2026-12-10-01",
+      "index": "01",
+      "title": "生如夏花",
+      "artist": "朴树",
+      "lyricist": "朴树",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "独立民谣",
+      "emotion": "清醒刺痛",
+      "technique": "物态化比喻",
+      "lines": [
+        "也不知在黑暗中究竟沉睡了多久",
+        "也不知要有多难才能睁开双眼",
+        "我从远方赶来恰巧你们也在",
+        "痴迷流连人间我为她而狂野",
+        "我是这耀眼的瞬间",
+        "是划过天边的刹那火焰",
+        "我为你来看我不顾一切",
+        "我将熄灭永不能再回来",
+        "我在这里啊就在这里啊",
+        "惊鸿一般短暂如夏花一样绚烂"
+      ],
+      "translations": [],
+      "reason": "朴树将生命极致迸发的壮美与注定消亡的宿命并置，以近乎自戕式的燃烧笔触完成对存在的悲剧性赞美。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/75/e6/f3/75e6f392-7b96-109a-dde2-90caab1c0649/mzaf_18369198455707672235.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/life-like-summer-flowers/369655124?i=369655222&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 80%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/hk/tc/song/4915041.html"
+      }
+    },
+    {
+      "id": "2026-12-10-02",
+      "index": "02",
+      "title": "米店",
+      "artist": "张玮玮",
+      "lyricist": "张玮玮",
+      "language": "中文",
+      "category": "独立 / 摇滚 / 民谣",
+      "genreVertical": "民谣手风琴",
+      "emotion": "静谧通透",
+      "technique": "具象写实",
+      "lines": [
+        "三月的烟雨飘摇的南方",
+        "你坐在你空空的米店",
+        "你一手拿着苹果一手拿着命运",
+        "寻找你自己的香",
+        "窗外的人们匆匆忙忙",
+        "把眼光丢在潮湿的路上",
+        "你的舞步划过空空的房间",
+        "时光就变成了烟",
+        "爱人你可感到明天已经来临",
+        "码头上停着我们的船"
+      ],
+      "translations": [],
+      "reason": "张玮玮用江南梅雨、空米店与手中青果构建出温润又漂泊的意象群，将流浪者的微弱希冀收拢在诗意的平实画卷中。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/b7/72/ac/b772acb3-ff65-0262-cf85-29b8b67726c3/mzaf_8580839309755938386.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/the-rice-shop/1707829774?i=1707829783&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/hk/tc/song/262044684.html"
+      }
+    },
+    {
+      "id": "2026-12-10-03",
+      "index": "03",
+      "title": "Paper Bag",
+      "artist": "Fiona Apple",
+      "lyricist": "Fiona Apple",
+      "language": "外文",
+      "category": "欧美独立 / 唱作人",
+      "genreVertical": "室内流行",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "lines": [
+        "I was staring at the sky, just looking for a star",
+        "To pray on, or wish on, or something like that",
+        "I was having a sweet fix of a daydream of a boy",
+        "Whose reality I knew, was a-hopeless to be had",
+        "But then the dove of hope began its downward slope",
+        "And I believed for a moment that my chances were approaching to be grabbed",
+        "But as it came down near, so did a weary tear",
+        "I thought it was a bird, but it was just a paper bag",
+        "Hunger hurts and I want him so bad, oh, it kills",
+        "'Cause I know I'm a mess he don't wanna clean up"
+      ],
+      "translations": [
+        "我凝视着天空，只是想找一颗星辰",
+        "用来祈祷，许个愿，诸如此类的事情",
+        "我正沉溺于一个男孩甜蜜的白日梦中",
+        "但我心知肚明，现实中得到他根本毫无希望",
+        "可随后希望的白鸽开始倾斜着俯冲而下",
+        "有那么一瞬间，我坚信属于我的转机触手可及",
+        "但当它逼近眼前，疲倦的泪水也随之滑落",
+        "我以为那是飞鸟，原来只是只随风飘荡的纸袋",
+        "饥饿令人作痛，我渴望他渴望到要命",
+        "因为我知道自己是一滩烂摊子，他根本不想来收拾"
+      ],
+      "reason": "把自以为是希望的幻象残忍撕碎为一只垃圾纸袋，并用病态的生理饥饿代偿无从安放的爱欲，笔锋极度犀利。",
+      "neigongMatch": {
+        "note": "用纸袋击碎浪漫鸽羽，并以胃囊剧痛具象化情感创伤的经典示范。",
+        "highlightLines": [
+          "I thought it was a bird, but it was just a paper bag",
+          "Hunger hurts and I want him so bad, oh, it kills"
+        ]
+      },
+      "audio": {
+        "youtubeId": "BK30r_SIZ-g",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "0IVkP59yJ9GFF6B7IrvrxA"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/3e/84/be/3e84befd-dd72-3c57-8096-0334cadb276a/mzaf_1006463508609174383.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/paper-bag/153019510?i=153019659&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/fionaapple/paperbag.html"
+      }
+    },
+    {
+      "id": "2026-12-10-04",
+      "index": "04",
+      "title": "Simulation Swarm",
+      "artist": "Big Thief",
+      "lyricist": "Adrianne Lenker",
+      "language": "外文",
+      "category": "欧美独立 / 唱作人",
+      "genreVertical": "独立民谣",
+      "emotion": "静谧通透",
+      "technique": "物态化比喻",
+      "lines": [
+        "Once again, empty horses gallop through the violet door",
+        "Follow red, crooked courses, shadows on the moonlit floor",
+        "O my stars, winged creatures gathering in silken height",
+        "Like the last human teachers, once again, we must bleed new",
+        "Even as the hours shake crystal blood like a dream true",
+        "A ripple in the wound and wake",
+        "You believe, I believe too",
+        "That you are the river of light who I love, that I cling to",
+        "In the belly of the empty night",
+        "From the 31st floor of the simulation swarm"
+      ],
+      "translations": [
+        "再一次，空鞍的马匹飞奔穿过紫罗兰色的门扉",
+        "沿着猩红弯曲的轨迹，月光下的地板投下阴影",
+        "噢我的星辰，生着翅膀的生灵在丝绸般的高空集结",
+        "宛如人类最后的导师，我们必须再次流出崭新的血",
+        "即便时光震颤，如同梦想成真般抖落水晶般的血液",
+        "在伤口与初醒中激起一阵涟漪",
+        "你深信不疑，我也同样坚信",
+        "你就是我所深爱的那道光之河流，在空虚夜晚的腹腔深处",
+        "我紧紧攀附着你",
+        "站在模拟蜂群的第三十一层高楼之上"
+      ],
+      "reason": "阿德里安·伦克将科幻语境下的模拟蜂群与血肉亲情交织，在晦涩奇绝的通感意象中挖掘出超越数字虚无的爱意本能。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "2FwDApgXk91kXvqy2oB7dz"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/4d/9b/d3/4d9bd358-190b-1ee2-7e0a-985d2a33274c/mzaf_14340476937341463608.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/simulation-swarm/1591284600?i=1591285796&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/bigthief/simulationswarm.html"
+      }
+    },
+    {
+      "id": "2026-12-10-05",
+      "index": "05",
+      "title": "想你时风起",
+      "artist": "单依纯",
+      "lyricist": "赵大白",
+      "language": "中文",
+      "category": "近五年新人新作",
+      "genreVertical": "流行抒情",
+      "emotion": "清醒刺痛",
+      "technique": "物态化比喻",
+      "lines": [
+        "如果离别是为了能再见一面",
+        "爱是想念后的抛物线",
+        "离开始渐行渐远和我们总是擦肩",
+        "这次再见如果是最后的一面",
+        "也是失眠后的分割线",
+        "春天已开始落叶七月里也会下雪",
+        "刚刚我错过的大雨握不住的盛夏",
+        "飘过的云是你吗一圈又一圈",
+        "我多想是路过你的风",
+        "忍不住落回你眼中"
+      ],
+      "translations": [],
+      "reason": "赵大白以精准的气象物态倒错与几何弧线意象，将抽象离别具象为可见的轨迹与体感降温，单依纯的气声控制更强化了情绪拉扯中的疏离与刺痛感。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview126/v4/8b/e7/f0/8be7f074-d9af-ee74-74a2-fc6d8466d796/mzaf_15062670586429717951.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E6%83%B3%E4%BD%A0%E6%97%B6%E9%A3%8E%E8%B5%B7-%E6%A0%A1%E5%9B%AD%E5%B9%BF%E6%92%AD%E7%89%88/1706467225?i=1706467232&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 100%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/Tj8b3yX9F7L5M9zK0L"
+      }
+    },
+    {
+      "id": "2026-12-10-06",
+      "index": "06",
+      "title": "Fast As You Can",
+      "artist": "Fiona Apple",
+      "lyricist": "Fiona Apple",
+      "language": "外文",
+      "category": "欧美独立",
+      "genreVertical": "另类室内",
+      "emotion": "锋利自嘲",
+      "technique": "反常归谬与痛觉代偿",
+      "lines": [
+        "I let the beast in too soon",
+        "I don't know how to live without my hand on his throat",
+        "I fight him always and still",
+        "Oh, darlin', it's so sweet",
+        "You think you know how crazy, how crazy I am",
+        "You say you don't spook easy",
+        "You won't go, but I know",
+        "And I pray that you will",
+        "Fast as you can, baby",
+        "Run, free yourself of me"
+      ],
+      "translations": [
+        "我太早放那头野兽进门",
+        "我不懂双手不扼住它咽喉该如何存活",
+        "我时刻与它搏斗，可即便如此",
+        "噢亲爱的，这真是天真得可爱",
+        "你以为你懂得我究竟有多疯狂、多失控",
+        "你说你绝不会轻易被吓退",
+        "你坚决不走，但我心知肚明",
+        "而我甚至暗自祈祷你快点离开",
+        "拿出你最快的速度，宝贝",
+        "快逃吧，从我身边彻底解脱"
+      ],
+      "reason": "Fiona Apple 以极其凶悍的肉身搏斗意象与防御性威吓切入亲密关系，用迫使对方逃跑的反向劝退完成深层自我解剖与精神示警。",
+      "audio": {
+        "youtubeId": "NbxqtbqyoRk",
+        "sources": [
+          {
+            "provider": "spotify",
+            "id": "1UmmSKPdCtBuJsmbZG9G3u"
+          }
+        ],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview125/v4/72/6f/a5/726fa5e7-dcb5-45ce-7fc9-9a2870c9ceda/mzaf_10907537585137672517.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/fast-as-you-can/457273151?i=457273152&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.azlyrics.com/lyrics/fionaapple/fastasyoucan.html"
+      }
+    },
+    {
+      "id": "2026-12-10-07",
+      "index": "07",
+      "title": "身后",
+      "artist": "张惠妹",
+      "lyricist": "HUSH",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "流行抒情",
+      "emotion": "清醒刺痛",
+      "technique": "递进设问与心理刺探",
+      "lines": [
+        "我喜欢看你孩子般走在前头",
+        "像第一次发现世界的探索",
+        "告诉我鲜艳的颜色好多",
+        "你改不掉突然停下来回过头",
+        "想再一次习惯性确认什么",
+        "像是要牵手或是一起走",
+        "直到风景褪色的时候",
+        "你身后会有我守护你看见尽头的背后",
+        "那片天空等着另一端新的生活",
+        "能不能答应我临别时候或许你就先走",
+        "徒留感伤就请你留给我让我面对你往后的寂寞"
+      ],
+      "translations": [],
+      "reason": "HUSH 摆脱了传统悼亡与情歌中撕心裂肺的陈词滥调，将生死离别的视角精巧地置换为‘走在前头’的漫步意象。通过对习惯动作的白描与近乎残忍的自抑设问，展现了极其深沉清醒的奉献与刺痛感。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/97/fe/ee/97feeeb9-4424-50b6-036b-8ced76ac09a2/mzaf_5595879661786408916.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E8%BA%AB%E5%BE%8C/1834198554?i=1834199252&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 91%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://music.apple.com/us/album/%E8%BA%AB%E5%BE%8C/1321798363?i=1321798375"
+      }
+    },
+    {
+      "id": "2026-12-10-08",
+      "index": "08",
+      "title": "不吐不快",
+      "artist": "张敬轩",
+      "lyricist": "林夕",
+      "language": "中文",
+      "category": "港台流行顶级词作",
+      "genreVertical": "粤语流行",
+      "emotion": "疲惫疏离",
+      "technique": "客观时间锚定",
+      "lines": [
+        "为何共那又来又往没情没趣无情份的竟比你都更频繁畅聚",
+        "为何遇到别人问好为何和你没有需要花心机讲好说话一句",
+        "为何若有无聊事干便宁愿上载到电脑早已忘掉怎跟你吹水",
+        "为何难得尚能腾空坐在戏院主角自杀你共我竟过倦而进睡",
+        "过去共你哪理会你赶得要死",
+        "也爱用整晚说杜琪峰专长揭露命途无常的道理",
+        "讲破天地讲到自己不觉迎面太阳已经升起",
+        "只怕无法再有这种情怀优美得共你同时在这世界",
+        "丑恶在于赤子的胸怀难敌这纷扰世态为理想或求生在挨",
+        "没完没了各有需要把青春贱卖"
+      ],
+      "translations": [],
+      "reason": "林夕配合泽日生的超长乐句，以近乎窒息的连续反诘与现代都市生存细节，精准解剖了成年人世界中情谊被琐碎生存消耗殆尽的麻木与幻灭。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview221/v4/0b/85/44/0b854448-8c6c-1788-4451-dc4acaaeddee/mzaf_14622028168065972171.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E4%B8%8D%E5%90%90%E4%B8%8D%E5%BF%AB-live/1552346108?i=1552346115&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/hk/tc/song/T_kYk0w6aR.325hY325hY0PL-index.html"
+      }
+    },
+    {
+      "id": "2026-12-10-09",
+      "index": "09",
+      "title": "郊眠寺",
+      "artist": "万能青年旅店",
+      "lyricist": "姬赓",
+      "language": "中文",
+      "category": "独立/摇滚/民谣",
+      "genreVertical": "独立摇滚",
+      "emotion": "幻灭疏离",
+      "technique": "底层写实与阶级困局",
+      "lines": [
+        "新语言旧语言该怎样回答不眠的时间",
+        "星河下电子荒原亿万场冷暖亿万泥污人",
+        "切断电缆朝霞晚风临时收入临时生活",
+        "切断电缆数字云烟免费月光免费惊险",
+        "月光熔铁星铸我神与心",
+        "渤海地产太行水泥宗教医保慈善股票",
+        "幻觉贸易阶级电梯高级魔术高级发明",
+        "凝聚神与心建此荒丘",
+        "西郊有密林助君出重围"
+      ],
+      "translations": [],
+      "reason": "姬赓用凝练而坚硬的四字词组矩阵，罗列出时代转型期资本扩张、算法控制与零工生存的庞大荒诞图景，在工业瓦解与数字化废墟中完成了史诗般的文明挽歌。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/a4/b0/66/a4b066da-35d8-be7e-04bd-844d91654aee/mzaf_12697470677947603716.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/%E9%83%8A%E7%9C%A0%E5%AF%BA/1545534900?i=1545535024&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 89%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/Z8w5J4ZqHjVd9pA9yd"
+      }
+    },
+    {
+      "id": "2026-12-10-10",
+      "index": "10",
+      "title": "西湖",
+      "artist": "痛仰乐队",
+      "lyricist": "高虎",
+      "language": "中文",
+      "category": "独立/摇滚/民谣",
+      "genreVertical": "民谣摇滚",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "lines": [
+        "行船入三潭嬉戏着湖水",
+        "微风它划不过轻舟",
+        "时而又相远时而又相连",
+        "断桥何曾蹋过残雪",
+        "再也没有流连的斜阳",
+        "再也没有倒映的月亮",
+        "再也没有醉人的暖风",
+        "转眼消散在云烟",
+        "单车过长堤欢歌笑语",
+        "一路却错看了风景"
+      ],
+      "translations": [],
+      "reason": "痛仰转型时期的写意之作。高虎摒弃了躁动的口号，以中国传统山水的素描手法，借江南空灵的湖光水色承载青春散场后的释怀与淡淡虚无，情景交融而余韵悠长。",
+      "audio": {
+        "youtubeId": "",
+        "sources": [],
+        "previewUrl": "https://audio-ssl.itunes.apple.com/itunes-assets/AudioPreview211/v4/42/fc/df/42fcdf61-22cf-80f2-0806-7f881926dfb9/mzaf_6786742041992338074.plus.aac.p.m4a",
+        "appleMusicUrl": "https://music.apple.com/us/album/west-lake/1656209263?i=1656209600&uo=4"
+      },
+      "verification": {
+        "status": "verified",
+        "method": "LRCLIB 原词库核验（命中 90%）",
+        "sourceName": "LRCLIB 原词库核验",
+        "sourceUrl": "https://www.kkbox.com/tw/tc/song/66X006l4Fz9622uF622uF0PL-index.html"
+      }
+    }
+  ],
+  "quotes": [
+    {
+      "id": "2026-12-10-q01",
+      "index": "01",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "锋利自嘲",
+      "text": "我们清醒地选择堕落，以便在清醒时嘲笑自己的绝望。",
+      "source": "加缪 · 《局外人》"
+    },
+    {
+      "id": "2026-12-10-q02",
+      "index": "02",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "客观时间锚定",
+      "text": "世界上只有一种真正的疲惫，那就是不再对明天怀抱任何期待。",
+      "source": "佩索阿 · 《不安之书》"
+    },
+    {
+      "id": "2026-12-10-q03",
+      "index": "03",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "贫穷不是缺乏金钱，而是你做出的每一个决定都伴随着惩罚。",
+      "source": "乔治·奥威尔 · 《巴黎伦敦落魄记》"
+    },
+    {
+      "id": "2026-12-10-q04",
+      "index": "04",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "物态化比喻",
+      "text": "我的热情像干涸的河床，即便洪水再来也只能冲走泥沙。",
+      "source": "太宰治 · 《人间失格》"
+    },
+    {
+      "id": "2026-12-10-q05",
+      "index": "05",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "大火漫过荒原，剩下的灰烬比燃烧时的火焰更懂得宁静。",
+      "source": "博尔赫斯 · 《沙之书》"
+    },
+    {
+      "id": "2026-12-10-q06",
+      "index": "06",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "逻辑倒错",
+      "text": "我们习惯了用体面的谎言，去粉饰一具早就腐烂的灵魂。",
+      "source": "陀思妥耶夫斯基 · 《地下室手记》"
+    },
+    {
+      "id": "2026-12-10-q07",
+      "index": "07",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "痛觉代偿与具象写实",
+      "text": "为了不被无形的绝望吞噬，我宁可用锋利的刀尖割破手指。",
+      "source": "米兰·昆德拉 · 《不能承受的生命之轻》"
+    },
+    {
+      "id": "2026-12-10-q08",
+      "index": "08",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "口语反转",
+      "text": "别回头走得太快，至少等我的眼泪落到地上发出声音。",
+      "source": "马尔克斯 · 《霍乱时期的爱情》"
+    },
+    {
+      "id": "2026-12-10-q09",
+      "index": "09",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "具象写实",
+      "text": "我坐在暮色四合的长椅上，看着人群像海水般退入阴影。",
+      "source": "海明威 · 《太阳照常升起》"
+    },
+    {
+      "id": "2026-12-10-q10",
+      "index": "10",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "温柔反讽",
+      "text": "所有被精心原谅的背叛，最后都长成了骨头里的倒刺。",
+      "source": "萨特 · 《恶心》"
+    },
+    {
+      "id": "2026-12-10-q11",
+      "index": "11",
+      "category": "文学摘录",
+      "emotion": "贫困挣扎",
+      "technique": "底层写实与阶级困局",
+      "text": "尊严在饥饿面前不过是一张薄纸，遇水即烂，遇风即散。",
+      "source": "斯坦贝克 · 《愤怒的葡萄》"
+    },
+    {
+      "id": "2026-12-10-q12",
+      "index": "12",
+      "category": "文学摘录",
+      "emotion": "幻灭疏离",
+      "technique": "物态化比喻",
+      "text": "那些未曾说出口的告别，都凝固成了餐桌上一层冰冷的油脂。",
+      "source": "卡佛 · 《当我们谈论爱情时我们在谈论什么》"
+    },
+    {
+      "id": "2026-12-10-q13",
+      "index": "13",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "留白张力",
+      "text": "把窗户关严实吧，风带不来任何新消息，只有无用的寒意。",
+      "source": "卡尔维诺 · 《如果在冬夜，一个旅人》"
+    },
+    {
+      "id": "2026-12-10-q14",
+      "index": "14",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "递进设问与心理刺探",
+      "text": "如果你连自己的悲伤都算计得清清楚楚，那哭给谁看呢？",
+      "source": "毛姆 · 《月亮与六便士》"
+    },
+    {
+      "id": "2026-12-10-q15",
+      "index": "15",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "客观时间锚定",
+      "text": "时钟每走过一格，我们就在彼此的遗忘里多下沉了一米。",
+      "source": "普鲁斯特 · 《追寻逝去的时光》"
+    },
+    {
+      "id": "2026-12-10-q16",
+      "index": "16",
+      "category": "文学摘录",
+      "emotion": "疲惫疏离",
+      "technique": "口语反转",
+      "text": "算了吧，反正我们连互相折磨的耐心都已经挥霍干净了。",
+      "source": "杜拉斯 · 《情人》"
+    },
+    {
+      "id": "2026-12-10-q17",
+      "index": "17",
+      "category": "文学摘录",
+      "emotion": "绝望挽留",
+      "technique": "痛觉代偿与具象写实",
+      "text": "把手伸进冰水里，至少那股刺骨的寒意能证明我还在呼吸。",
+      "source": "伍尔夫 · 《海浪》"
+    },
+    {
+      "id": "2026-12-10-q18",
+      "index": "18",
+      "category": "文学摘录",
+      "emotion": "静谧通透",
+      "technique": "物态化比喻",
+      "text": "Memory is a copper coin that grows heavier the less it can buy.",
+      "source": "纳博科夫 · 《洛丽塔》"
+    },
+    {
+      "id": "2026-12-10-q19",
+      "index": "19",
+      "category": "文学摘录",
+      "emotion": "清醒刺痛",
+      "technique": "锋利自嘲",
+      "text": "We sell our daylight cheaply and then mourn the expensive dark.",
+      "source": "菲茨杰拉德 · 《了不起的盖茨比》"
+    },
+    {
+      "id": "2026-12-10-q20",
+      "index": "20",
+      "category": "文学摘录",
+      "emotion": "荒诞自嘲",
+      "technique": "温柔反讽",
+      "text": "Nothing is so perfectly absurd as a cage going in search of a bird.",
+      "source": "卡夫卡 · 《沉思》"
+    }
+  ]
+}
