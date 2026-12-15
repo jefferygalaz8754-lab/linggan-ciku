@@ -1,7 +1,15 @@
 {
-  "latest": "2026-12-11",
-  "updatedAt": "2026-12-11T01:06:24.676Z",
+  "latest": "2026-12-15",
+  "updatedAt": "2026-12-15T01:11:51.448Z",
   "issues": [
+    {
+      "date": "2026-12-15",
+      "displayDate": "2026年12月15日 星期二",
+      "neigongTitle": "错位反差与隐性自嘲：撕开情感书写的体面假面",
+      "coreTechnique": "错位反差与隐性自嘲",
+      "songCount": 10,
+      "quoteCount": 18
+    },
     {
       "date": "2026-12-11",
       "displayDate": "2026年12月11日 星期五",
